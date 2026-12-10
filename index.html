@@ -61,7 +61,7 @@
 <header>
   <nav class="wrap" aria-label="Principal">
     <a href="#top" class="logo" aria-label="Grupo Almeida, voltar ao início"><img src="img/logo-marca.png" alt="" width="52" height="40"><span>GRUPO ALMEIDA<small>OPERADOR LOGÍSTICO E TRANSPORTES</small></span></a>
-    <button type="button" class="lang" id="lang" lang="en" aria-label="English version">EN</button>
+    <div class="langs"><button type="button" class="lang" id="lang" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Idioma: português">PT</button><div class="lang-menu" id="lang-menu" hidden><button type="button" data-l="pt" lang="pt-BR">Português</button><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="es" lang="es">Español</button></div></div>
     <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <div class="menu" id="menu">
       <a href="#frota">Frota</a>
@@ -74,6 +74,23 @@
     </div>
   </nav>
 </header>
+
+<nav class="trip" id="trip" aria-label="Sua viagem pela página">
+  <div class="trip-road" aria-hidden="true"><span class="trip-fill" id="trip-fill"></span><span class="trip-truck" id="trip-truck"><svg><use href="#i-truck"/></svg></span></div>
+  <ol>
+    <li><a class="ts" href="#top">Partida</a></li>
+    <li><a class="ts" href="#missoes">Missões</a></li>
+    <li><a class="ts" href="#carga">Sua carga</a></li>
+    <li><a class="ts" href="#frota">Frota</a></li>
+    <li><a class="ts" href="#servicos">Serviços</a></li>
+    <li><a class="ts" href="#rotas">Rotas</a></li>
+    <li><a class="ts" href="#entrega">Entrega</a></li>
+    <li><a class="ts" href="#sobre">Quem somos</a></li>
+    <li><a class="ts" href="#rastreio">Rastreio</a></li>
+    <li><a class="ts" href="#duvidas">Dúvidas</a></li>
+    <li><a class="ts" href="#contato">Chegada</a></li>
+  </ol>
+</nav>
 
 <main id="top">
   <section class="hero">
@@ -96,7 +113,7 @@
     <div class="wrap">
       <h2 class="q-head" id="t-quick">O que você procura?</h2>
       <div class="q-grid">
-        <a class="q-card" href="#servicos"><svg aria-hidden="true"><use href="#i-truck"/></svg><b>Serviços</b><span>Encontre pelo tipo de carga</span></a>
+        <a class="q-card" href="#carga"><svg aria-hidden="true"><use href="#i-truck"/></svg><b>Serviços</b><span>Encontre pelo tipo de carga</span></a>
         <a class="q-card" href="#rastreio"><svg aria-hidden="true"><use href="#i-search"/></svg><b>Rastrear carga</b><span>Pelo número da nota fiscal</span></a>
         <a class="q-card" href="https://grupoalmeidatransportes.com.br/Pages/LoginUser.php" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-box"/></svg><b>Pedir coleta</b><span>Portal do cliente cadastrado</span></a>
         <a class="q-card wa-link" data-msg="Olá! Vim pelo site do Grupo Almeida."><svg aria-hidden="true"><use href="#i-wa"/></svg><b>Falar com a equipe</b><span>Atendimento pelo WhatsApp</span></a>
@@ -112,6 +129,51 @@
       <div><strong>Urbana e rural</strong><span>a gente vai onde a carga está</span></div>
     </div>
   </div>
+
+  <section class="missoes on-dark" id="missoes" aria-labelledby="t-missoes">
+    <p class="bigword" aria-hidden="true">PROVA DE ESTRADA</p>
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Prova de estrada</p><h2 id="t-missoes">Carga difícil? <em>A gente dá conta.</em></h2></div>
+        <p>Não é promessa: são viagens reais, feitas pela equipe e mostradas no Instagram da empresa.</p>
+      </div>
+      <div class="ms-grid">
+        <article class="ms ms-big" data-reveal>
+          <img src="img/conteiner-rural.webp" alt="Contêiner sendo içado por caminhão munck em área rural" loading="lazy">
+          <div class="ms-txt"><p class="ms-n"><span class="cnt">8</span><small>contêineres</small></p><h3>90 km de estrada de terra</h3><p>Até a zona rural de Vila Bela da Santíssima Trindade/MT. Chegaram e foram posicionados no lugar com munck.</p></div>
+        </article>
+        <article class="ms" data-reveal>
+          <img src="img/hero-tratores.webp" alt="Quatro tratores amarrados numa mesma carreta" loading="lazy">
+          <div class="ms-txt"><p class="ms-n"><span class="cnt">4</span><small>tratores numa carreta só</small></p><p>De Lins/SP a Nova Viçosa, no extremo sul da Bahia, amarrados com cinta.</p></div>
+        </article>
+        <article class="ms" data-reveal>
+          <img src="img/estrutura-rs.webp" alt="Estruturas metálicas inteiras amarradas numa carreta" loading="lazy">
+          <div class="ms-txt"><p class="ms-n"><span class="ms-w">Inteira</span><small>sem desmontar</small></p><p>Estruturas metálicas grandes, de Nova Bassano/RS a São Paulo/SP, como carga indivisível.</p></div>
+        </article>
+        <article class="ms ms-flags" data-reveal>
+          <div class="ms-txt"><p class="ms-n"><span class="cnt">5</span><small>países no mapa</small></p><p>Brasil, Argentina, Paraguai, Uruguai e Bolívia. Saindo de Contagem/MG, com bases em Curitiba, Salvador e Manaus.</p><span class="flags"><svg class="flag" role="img" aria-label="Brasil"><title>Brasil</title><use href="#f-br"/></svg><svg class="flag" role="img" aria-label="Argentina"><title>Argentina</title><use href="#f-ar"/></svg><svg class="flag" role="img" aria-label="Paraguai"><title>Paraguai</title><use href="#f-py"/></svg><svg class="flag" role="img" aria-label="Uruguai"><title>Uruguai</title><use href="#f-uy"/></svg><svg class="flag" role="img" aria-label="Bolívia"><title>Bolívia</title><use href="#f-bo"/></svg></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="carga" id="carga" aria-labelledby="t-carga">
+    <p class="bigword" aria-hidden="true">SUA CARGA, NOSSA ESTRADA</p>
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Feito para a sua carga</p><h2 id="t-carga">O que você <em>precisa levar?</em></h2></div>
+        <p>Escolha o tipo de carga e veja como a gente faz esse transporte e o que avalia antes de sair. O resto do site se ajusta à sua escolha.</p>
+      </div>
+      <div class="pf-opts" role="group" aria-label="Tipo de carga">
+        <button type="button" class="pf" data-p="agro" aria-pressed="false"><img src="img/agro-implementos.webp" alt="" loading="lazy"><b>Máquinas agrícolas</b><span>tratores, implementos, insumos</span></button>
+        <button type="button" class="pf" data-p="ind" aria-pressed="false"><img src="img/bobinas.webp" alt="" loading="lazy"><b>Carga da indústria</b><span>bobinas, big bags, madeira</span></button>
+        <button type="button" class="pf" data-p="indiv" aria-pressed="false"><img src="img/prancha-pe.webp" alt="" loading="lazy"><b>Peça grande ou indivisível</b><span>estruturas, tanques, tubos</span></button>
+        <button type="button" class="pf" data-p="munck" aria-pressed="false"><img src="img/conteiner-rural-2.webp" alt="" loading="lazy"><b>Contêiner ou içamento</b><span>munck para carregar e descarregar</span></button>
+        <button type="button" class="pf" data-p="ded" aria-pressed="false"><img src="img/bitrem.webp" alt="" loading="lazy"><b>Um caminhão só para mim</b><span>carga dedicada, direto ao destino</span></button>
+      </div>
+      <div class="pf-out" id="pf-out" aria-live="polite" hidden></div>
+    </div>
+  </section>
 
 
   <section id="frota" aria-labelledby="t-frota">
@@ -188,6 +250,7 @@
   </section>
 
   <section class="rotas on-dark" id="rotas" aria-labelledby="t-rotas">
+    <p class="bigword" aria-hidden="true">BRASIL + MERCOSUL</p>
     <div class="wrap">
       <div class="head">
         <div><p class="kicker">Rotas reais</p><h2 id="t-rotas">Por onde a gente <em>já passou</em></h2></div>
@@ -356,6 +419,7 @@
 </div>
 
 <script src="js/i18n-en.js"></script>
+<script src="js/i18n-es.js"></script>
 <script src="js/site.js"></script>
 </body>
 </html>
