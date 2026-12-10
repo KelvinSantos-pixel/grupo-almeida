@@ -3,11 +3,10 @@ const WA  = '5531984467200';   // (31) 98446-7200
 const WA2 = '5531991224323';   // (31) 99122-4323
 /* ======================= */
 
-const EN = document.documentElement.lang.startsWith('en');
-const B = document.documentElement.dataset.base || '';   // "../" na versão em inglês
+const B = '';
 
 /* textos das duas línguas */
-const T = EN ? {
+const TXT = {en: {
   waMsg: 'Hello! I found you on the Grupo Almeida website.',
   pause: 'Pause video', play: 'Play video', pauseL: 'Pause background video', playL: 'Play background video',
   menuOpen: 'Open menu', menuClose: 'Close menu',
@@ -46,7 +45,7 @@ const T = EN ? {
     ['Delivery', 'The cargo arrives and is unloaded as agreed, checked on the spot.']
   ],
   vals: ['Doing the right thing, with clarity about what is agreed with each customer.', 'Keeping our promises and caring for the cargo as if it were ours.', 'Respect for people, for the roads and for the communities we pass through.', 'Long-term relationships with customers, drivers and partners.']
-} : {
+}, pt: {
   waMsg: 'Olá! Vim pelo site do Grupo Almeida.',
   pause: 'Pausar vídeo', play: 'Ver vídeo', pauseL: 'Pausar o vídeo de fundo', playL: 'Tocar o vídeo de fundo',
   menuOpen: 'Abrir menu', menuClose: 'Fechar menu',
@@ -85,12 +84,23 @@ const T = EN ? {
     ['Entrega', 'A carga chega ao destino e é descarregada como combinado, com conferência na hora.']
   ],
   vals: ['Fazer o certo, com clareza no que é combinado com cada cliente.', 'Cumprir o que foi prometido e cuidar da carga como se fosse nossa.', 'Respeito às pessoas, às estradas e às comunidades por onde a gente passa.', 'Relação de longo prazo com clientes, motoristas e parceiros.']
-};
+}};
+let T = TXT.pt;
+
+/* foto do texto em português antes de qualquer mudança, para poder voltar */
+const I18N = window.I18N_EN;
+const TEXTNODES = (() => { const out = [], w = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT, {acceptNode: n => (n.parentElement.closest('script,style') || !n.nodeValue.trim()) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT}); while (w.nextNode()) out.push(w.currentNode); return out; })();
+const PT_TEXT = TEXTNODES.map(n => n.nodeValue);
+const ELS = [...document.querySelectorAll('*')];
+const PT_ATTR = I18N ? ELS.map(e => I18N.attrs.map(a => e.getAttribute(a))) : [];
+const I18N_OK = !!I18N && TEXTNODES.length === I18N.n && ELS.length >= I18N.attr.length;
+if (I18N && !I18N_OK) console.warn('i18n: estrutura mudou, rode docs/build_i18n.py', TEXTNODES.length, I18N.n);
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const wa = (msg, n) => `https://wa.me/${n == 2 ? WA2 : WA}?text=${encodeURIComponent(msg)}`;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-$$('.wa-link').forEach(a => { a.href = wa(a.dataset.msg || T.waMsg, a.dataset.num); a.target = '_blank'; a.rel = 'noopener'; });
+const bindWa = () => $$('.wa-link').forEach(a => { a.href = wa(a.dataset.msg || T.waMsg, a.dataset.num); a.target = '_blank'; a.rel = 'noopener'; });
+bindWa();
 $('#ano').textContent = new Date().getFullYear();
 
 /* cabeçalho, menu, vídeo */
@@ -126,9 +136,10 @@ $('#track-form').addEventListener('submit', e => {
 
 /* galeria */
 const IMGS = [['hero-tratores','agro'],['agro-implementos','agro'],['estrutura-rs','indiv'],['conteiner-rural','munck'],['bobinas','ind'],['bau-carga','ind'],['prancha-pe','indiv'],['hero-tanque','indiv'],['agro-implementos-2','agro'],['bigbags','ind'],['madeira','ind'],['munck-tubos','munck'],['conteiner-rural-2','munck'],['estrutura-rs-2','indiv'],['bitrem','ind'],['lona','ind']];
-const FOTOS = IMGS.map(([img, f], i) => [img, f, ...T.fotos[i]]);
+let FOTOS;
 const rail = $('#rail');
-rail.innerHTML = FOTOS.map(([img, f, t, d], i) => `<button type="button" class="shot" data-i="${i}" data-f="${f}" aria-label="${t}: ${T.bigger}"><img src="${B}img/${img}.webp" alt="${d}" loading="lazy"><span class="tag">${T.tags[f]}</span><span class="cap"><b>${t}</b>${d.split('.')[0].slice(0, 64)}</span></button>`).join('');
+const renderRail = () => { FOTOS = IMGS.map(([img, f], i) => [img, f, ...T.fotos[i]]); const pb = $('.filters [aria-pressed="true"]'); const fil = pb ? pb.dataset.f : ''; rail.innerHTML = FOTOS.map(([img, f, t, d], i) => `<button type="button" class="shot" data-i="${i}" data-f="${f}" aria-label="${t}: ${T.bigger}"><img src="${B}img/${img}.webp" alt="${d}" loading="lazy"><span class="tag">${T.tags[f]}</span><span class="cap"><b>${t}</b>${d.split('.')[0].slice(0, 64)}</span></button>`).join(''); $$('.shot').forEach(s => s.hidden = !!fil && s.dataset.f !== fil); };
+renderRail();
 const lb = $('#lb'); let lbI = 0;
 const visiveis = () => $$('.shot').filter(s => !s.hidden).map(s => +s.dataset.i);
 const lbShow = i => { lbI = i; const [img, , t, d] = FOTOS[i]; $('#lb-img').src = `${B}img/${img}.webp`; $('#lb-img').alt = d; $('#lb-t').textContent = t; $('#lb-d').textContent = d; const v = visiveis(); $('#lb-n').textContent = `${v.indexOf(i) + 1} ${T.of} ${v.length}`; };
@@ -152,13 +163,16 @@ $('#rail-next').addEventListener('click', () => rail.scrollBy({left: railStep(),
 const P = ([lon, lat]) => [((lon + 75) * 11 + 12).toFixed(1), ((6 - lat) * 11 + 12).toFixed(1)];
 const BR = [[-73.9,-7.3],[-72.9,-9.4],[-70.5,-11],[-68.7,-11.1],[-65.4,-9.8],[-64.4,-12.4],[-61,-13.5],[-60.2,-15.1],[-58.3,-16.3],[-58.2,-19.8],[-57.8,-22.1],[-55.7,-22.6],[-54.6,-25.6],[-53.7,-26.3],[-55.8,-28.2],[-57.6,-30.2],[-56,-31],[-53.4,-33.7],[-52.1,-32.1],[-50.7,-30.4],[-48.6,-28.5],[-48.5,-26],[-47.9,-25],[-46.3,-24],[-44.7,-23.3],[-42,-22.9],[-41,-22],[-40.3,-20.3],[-39.7,-19],[-39,-17.5],[-39,-14.5],[-38.5,-13],[-37,-11],[-35.2,-9],[-34.8,-7.2],[-35.2,-5.5],[-37.2,-4.8],[-38.5,-3.7],[-41,-2.9],[-44.3,-2.5],[-48.5,-1],[-50,0],[-51.2,4.4],[-52.5,2.3],[-54.5,2.3],[-56.5,1.9],[-58.5,1.3],[-59.8,2.4],[-60,5.2],[-61.3,4.5],[-62.8,3.6],[-64.1,3.9],[-64.8,2],[-66.9,1.2],[-67.8,2],[-69.5,1.1],[-69.4,-1.1],[-69.9,-4.3],[-72.9,-5.1]];
 const BASES = [['Contagem', [-44.05,-19.93], 'hq'], ['Curitiba', [-49.27,-25.43]], ['Salvador', [-38.5,-12.97]], ['Manaus', [-60.02,-3.12]]];
-const ROTAS = [
+const ROTAS0 = [
   {id:'ba', de:'Lins/SP', para:'Nova Viçosa/BA', a:[-49.75,-21.67], b:[-39.37,-17.89], img:'hero-tratores'},
   {id:'rs', de:'Nova Bassano/RS', para:'São Paulo/SP', a:[-51.7,-28.73], b:[-46.63,-23.55], img:'estrutura-rs'},
   {id:'es', de:'Nova Alvorada do Sul/MS', para:'São Mateus/ES', a:[-54.38,-21.46], b:[-39.86,-18.72], img:'agro-implementos'},
   {id:'pe', de:'Várzea Grande/MT', para:'Recife/PE', a:[-56.13,-15.65], b:[-34.9,-8.05], img:'prancha-pe'},
   {id:'mt', de:'', para:'Vila Bela da S. Trindade/MT', a:null, b:[-59.95,-15], img:'conteiner-rural'}
-].map(r => { const [carga, q, txt, de] = T.rotas[r.id]; return {...r, carga, q, txt, de: de || r.de}; });
+];
+let ROTAS, rotaAtual = 'ba';
+const mkRotas = () => { ROTAS = ROTAS0.map(r => { const [carga, q, txt, de] = T.rotas[r.id]; return {...r, carga, q, txt, de: de || r.de}; }); };
+mkRotas();
 const NS = 'http://www.w3.org/2000/svg', map = $('#map');
 const el = (tag, attrs, parent = map) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); parent.appendChild(n); return n; };
 el('polygon', {points: BR.map(p => P(p).join(',')).join(' '), class:'br'});
@@ -179,13 +193,15 @@ BASES.forEach(([n, c, k]) => {
   el('text', {x: +x + 11, y: +y + 4, class:'lbl'}).textContent = n;
 });
 const labels = el('g', {});
-$('#rt-list').innerHTML = ROTAS.map(r => `<button type="button" class="rt-btn" aria-pressed="false" data-id="${r.id}"><b>${r.de} → ${r.para}</b><small>${r.carga}</small><span class="when">${r.q}</span></button>`).join('');
-function pickRota(id){
+const renderRotas = () => { $('#rt-list').innerHTML = ROTAS.map(r => `<button type="button" class="rt-btn" aria-pressed="false" data-id="${r.id}"><b>${r.de} → ${r.para}</b><small>${r.carga}</small><span class="when">${r.q}</span></button>`).join(''); };
+renderRotas();
+function pickRota(id, draw = true){
+  rotaAtual = id;
   const r = ROTAS.find(x => x.id === id);
   $$('.rt-btn').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
   Object.entries(routeEls).forEach(([k, p]) => { p.classList.toggle('on', k === id); p.classList.remove('draw'); });
   const p = routeEls[id];
-  if (p && !reduce) { p.style.setProperty('--len', Math.ceil(p.getTotalLength())); void p.getBBox(); p.classList.add('draw'); }
+  if (p && !reduce && draw) { p.style.setProperty('--len', Math.ceil(p.getTotalLength())); void p.getBBox(); p.classList.add('draw'); }
   labels.innerHTML = '';
   [[r.a, r.de], [r.b, r.para]].forEach(([c, n]) => { if (!c) return; const [x, y] = P(c); el('text', {x: +x - 6, y: +y - 9, class:'lbl', 'text-anchor':'end'}, labels).textContent = n.split('/')[0]; });
   $('#rt-card').innerHTML = `<img src="${B}img/${r.img}.webp" alt="${r.carga}"><div><h3>${r.de} → ${r.para}</h3><p>${r.txt}</p></div>`;
@@ -195,7 +211,9 @@ pickRota('ba');
 
 /* linha do tempo */
 const stops = $$('.stop'), fill = $('#road-fill');
+let stopAtual = 0;
 const setStop = i => {
+  stopAtual = i;
   stops.forEach((s, k) => s.setAttribute('aria-pressed', k === i));
   $('#sc-n').textContent = String(i + 1).padStart(2, '0'); $('#sc-t').textContent = T.stops[i][0]; $('#sc-d').textContent = T.stops[i][1];
   fill.style.width = (i / (T.stops.length - 1) * 84) + '%';
@@ -205,7 +223,8 @@ setStop(0);
 
 /* valores */
 const vbtns = $$('.values button');
-const setVal = i => { vbtns.forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('#val-txt').textContent = T.vals[i]; };
+let valAtual = 0;
+const setVal = i => { valAtual = i; vbtns.forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('#val-txt').textContent = T.vals[i]; };
 vbtns.forEach((b, i) => b.addEventListener('click', () => setVal(i)));
 setVal(0);
 
@@ -217,6 +236,30 @@ $('#faq-q').addEventListener('input', e => {
   faqs.forEach(d => { const hit = !q || norm(d.textContent).includes(q); d.hidden = !hit; if (hit) n++; d.open = !!q && hit && n <= 2; });
   $('#faq-empty').hidden = n > 0;
 });
+
+/* troca de língua na mesma página */
+const langBtn = $('#lang');
+function setLang(l, push = true){
+  if (!I18N_OK) return;
+  const en = l === 'en';
+  TEXTNODES.forEach((n, i) => { n.nodeValue = en && I18N.text[i] != null ? I18N.text[i] : PT_TEXT[i]; });
+  ELS.forEach((e, i) => { const row = en ? I18N.attr[i] : null; I18N.attrs.forEach((a, k) => { const v = row && row[k] != null ? row[k] : PT_ATTR[i][k]; if (v != null) e.setAttribute(a, v); }); });
+  document.documentElement.lang = en ? 'en' : 'pt-BR';
+  langBtn.lang = en ? 'pt-BR' : 'en';
+  T = TXT[en ? 'en' : 'pt'];
+  bindWa(); renderRail(); mkRotas(); renderRotas(); pickRota(rotaAtual, false); setStop(stopAtual); setVal(valAtual); setVid(!vid.paused);
+  $('#ano').textContent = new Date().getFullYear();
+  burger.setAttribute('aria-label', menu.classList.contains('open') ? T.menuClose : T.menuOpen);
+  $('#t-err').textContent = '';
+  if (lb.open) lbShow(lbI);
+  if (push) history.replaceState(null, '', (en ? '?lang=en' : location.pathname) + location.hash);
+}
+if (I18N_OK) {
+  langBtn.addEventListener('click', () => setLang(document.documentElement.lang === 'en' ? 'pt' : 'en'));
+  const q = new URLSearchParams(location.search).get('lang');
+  const quer = q || ((navigator.languages || [navigator.language]).some(x => /^pt/i.test(x)) ? 'pt' : 'en');
+  if (quer === 'en') setLang('en', !!q);
+} else langBtn.hidden = true;
 
 addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); } });
 

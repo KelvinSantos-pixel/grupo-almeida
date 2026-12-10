@@ -12,8 +12,6 @@
 <meta name="theme-color" content="#0b1628">
 <meta name="robots" content="noindex"><!-- prévia: tirar quando o cliente aprovar -->
 <link rel="icon" href="img/icone.png">
-<link rel="alternate" hreflang="pt-BR" href="./">
-<link rel="alternate" hreflang="en" href="en/">
 <link rel="preload" href="img/hero-tratores.webp" as="image" fetchpriority="high">
 <link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>
@@ -63,7 +61,7 @@
 <header>
   <nav class="wrap" aria-label="Principal">
     <a href="#top" class="logo" aria-label="Grupo Almeida, voltar ao início"><img src="img/logo-marca.png" alt="" width="52" height="40"><span>GRUPO ALMEIDA<small>OPERADOR LOGÍSTICO E TRANSPORTES</small></span></a>
-    <a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+    <button type="button" class="lang" id="lang" lang="en" aria-label="English version">EN</button>
     <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <div class="menu" id="menu">
       <a href="#frota">Frota</a>
@@ -357,6 +355,7 @@
   <a class="btn btn-wa" href="#contato">Falar com a gente</a>
 </div>
 
+<script src="js/i18n-en.js"></script>
 <script src="js/site.js"></script>
 </body>
 </html>
