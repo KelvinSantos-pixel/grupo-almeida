@@ -137,6 +137,13 @@
   .trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:30px 0}
   .trust-row div{padding-left:1rem;border-left:2px solid;border-image:var(--metal) 1}
   .trust strong{display:block;font-size:clamp(1.4rem,2.5vw,2rem);font-weight:800;letter-spacing:-.02em}
+  .flags{display:inline-flex;gap:5px;align-items:center;vertical-align:middle}
+  .flag{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);flex-shrink:0}
+  .trust .flags{display:flex;margin:.35rem 0 .3rem}
+  .trust .flag{width:30px;height:20px}
+  .place .flags{margin-left:.3rem}
+  .place .flag{width:21px;height:14px}
+  @media (max-width:420px){.place .flags{display:none}}
   .trust span{font-size:.88rem;color:#b9c3d2}
   @media (max-width:760px){.trust-row{grid-template-columns:1fr 1fr;row-gap:1.4rem}}
 
@@ -376,6 +383,11 @@
   <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></g></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
   <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
+  <symbol id="f-br" viewBox="0 0 30 20"><rect width="30" height="20" fill="#009c3b"/><path d="M15 2.5 27.5 10 15 17.5 2.5 10z" fill="#ffdf00"/><circle cx="15" cy="10" r="4.6" fill="#002776"/><path d="M10.6 9.2c3-.9 6.4-.4 8.9 1.3" stroke="#fff" stroke-width=".9" fill="none"/></symbol>
+  <symbol id="f-ar" viewBox="0 0 30 20"><rect width="30" height="20" fill="#74acdf"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><circle cx="15" cy="10" r="2.2" fill="#f6b40e"/></symbol>
+  <symbol id="f-py" viewBox="0 0 30 20"><rect width="30" height="20" fill="#0038a8"/><rect width="30" height="13.33" fill="#fff"/><rect width="30" height="6.67" fill="#d52b1e"/><circle cx="15" cy="10" r="2" fill="none" stroke="#1b5e20" stroke-width=".8"/></symbol>
+  <symbol id="f-uy" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><g fill="#0038a8"><rect y="2.22" width="30" height="2.22"/><rect y="6.67" width="30" height="2.22"/><rect y="11.11" width="30" height="2.22"/><rect y="15.56" width="30" height="2.22"/></g><rect width="11" height="11.11" fill="#fff"/><circle cx="5.5" cy="5.5" r="2.6" fill="#fcd116"/></symbol>
+  <symbol id="f-bo" viewBox="0 0 30 20"><rect width="30" height="20" fill="#007934"/><rect width="30" height="13.33" fill="#f9e300"/><rect width="30" height="6.67" fill="#d52b1e"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></symbol>
 </svg>
 
@@ -404,7 +416,7 @@
     <button class="vtoggle" id="vtoggle" aria-label="Pausar o vídeo de fundo"><svg aria-hidden="true"><use href="#i-pause"/></svg><span>Pausar vídeo</span></button>
     <div class="wrap">
       <div class="hero-in">
-        <p class="place"><b>18 anos</b>Contagem/MG · Brasil e Mercosul</p>
+        <p class="place"><b>18 anos</b>Contagem/MG · Brasil e Mercosul <span class="flags"><svg class="flag" role="img" aria-label="Brasil"><title>Brasil</title><use href="#f-br"/></svg><svg class="flag" role="img" aria-label="Argentina"><title>Argentina</title><use href="#f-ar"/></svg><svg class="flag" role="img" aria-label="Paraguai"><title>Paraguai</title><use href="#f-py"/></svg><svg class="flag" role="img" aria-label="Uruguai"><title>Uruguai</title><use href="#f-uy"/></svg><svg class="flag" role="img" aria-label="Bolívia"><title>Bolívia</title><use href="#f-bo"/></svg></span></p>
         <h1><span class="ln"><span>Sua carga</span></span><span class="ln"><span>na estrada certa,</span></span><span class="ln"><span><em>da coleta à entrega.</em></span></span></h1>
         <p class="lead">Transporte rodoviário para o agro e a indústria: cargas indivisíveis e dedicadas, em zona urbana ou rural. Saímos da região de BH para todo o Brasil e o Mercosul.</p>
         <div class="cta-row"><a href="#frota" class="btn btn-primary">Conheça nossa operação</a><a href="#rotas" class="btn btn-line">Ver rotas que já fizemos</a></div>
@@ -417,7 +429,7 @@
     <div class="wrap trust-row" data-reveal>
       <div><strong>18 anos</strong><span>no transporte de cargas</span></div>
       <div><strong>4 bases</strong><span>Contagem, Curitiba, Salvador e Manaus</span></div>
-      <div><strong>Brasil + Mercosul</strong><span>rotas nacionais e internacionais</span></div>
+      <div><strong>Brasil + Mercosul</strong><span class="flags"><svg class="flag" role="img" aria-label="Brasil"><title>Brasil</title><use href="#f-br"/></svg><svg class="flag" role="img" aria-label="Argentina"><title>Argentina</title><use href="#f-ar"/></svg><svg class="flag" role="img" aria-label="Paraguai"><title>Paraguai</title><use href="#f-py"/></svg><svg class="flag" role="img" aria-label="Uruguai"><title>Uruguai</title><use href="#f-uy"/></svg><svg class="flag" role="img" aria-label="Bolívia"><title>Bolívia</title><use href="#f-bo"/></svg></span><span>rotas nacionais e internacionais</span></div>
       <div><strong>Urbana e rural</strong><span>a gente vai onde a carga está</span></div>
     </div>
   </div>
@@ -610,7 +622,7 @@
         <div class="faq">
           <div class="faq-search"><svg aria-hidden="true"><use href="#i-search"/></svg><label class="sr" for="faq-q">Buscar nas dúvidas</label><input id="faq-q" type="search" placeholder="Ex.: rural, munck, Mercosul"></div>
           <details><summary>Vocês atendem zona rural?</summary><p>Sim. Atendemos zona urbana e rural, inclusive entregas com longos trechos de estrada de terra, como a de 8 contêineres para Vila Bela da Santíssima Trindade/MT.</p></details>
-          <details><summary>Fazem transporte para fora do Brasil?</summary><p>Sim, atendemos o Brasil e os países do Mercosul.</p></details>
+          <details><summary>Fazem transporte para fora do Brasil?</summary><p>Sim, atendemos o Brasil e os países do Mercosul: Argentina, Paraguai, Uruguai e Bolívia.</p></details>
           <details><summary>O que é carga dedicada?</summary><p>É o transporte em lotação: o caminhão é exclusivo para uma carga e vai direto da origem ao destino, sem parar para outras entregas.</p></details>
           <details><summary>O que é carga indivisível?</summary><p>É a carga que não pode ser desmontada para o transporte, como tanques, tubos de grande diâmetro, estruturas e máquinas. Quando passa das medidas comuns, pode precisar de licença especial (AET).</p></details>
           <details><summary>Como rastreio minha carga?</summary><p>Use o campo "Rastreie sua carga" com o número da nota fiscal. O resultado abre no sistema de rastreio da empresa.</p></details>
