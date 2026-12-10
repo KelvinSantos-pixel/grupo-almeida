@@ -4,7 +4,7 @@ Transportadora / operador logístico com sede em Contagem/MG. Instagram @grupoal
 Feito em 10/12/2026 na mesma lógica do site do Recanto Almeida (`KelvinSantos-pixel/recanto-almeida`), com as cores da logo.
 
 ## Estado
-- Rascunho local, **não publicado** e sem repositório. Publicar só com o "sim" do Kelvin, depois das 17 verificações.
+- **Prévia publicada (10/12/2026, com o "sim" do Kelvin):** https://kelvinsantos-pixel.github.io/grupo-almeida/ · repositório `KelvinSantos-pixel/grupo-almeida` (público, GitHub Pages na `main`). Tem `noindex` (não aparece no Google) até o cliente aprovar. Ir para o domínio do cliente só com o OK do Grupo Almeida e o CNPJ no rodapé.
 - `docs/planejamento.md` — os 6 documentos. `docs/index-v1.html` = cópia da versão 1 (com cotação).
 - **Objetivo (Kelvin, 10/12/2026): mostrar a empresa e gerar valor ao cliente. NÃO é site de orçamento** — sem formulário de cotação; contato só por WhatsApp/telefone/e-mail.
 
