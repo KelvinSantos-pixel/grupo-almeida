@@ -297,6 +297,11 @@ if (I18N_OK) {
   const quer = q || ((navigator.languages || [navigator.language]).some(x => /^pt/i.test(x)) ? 'pt' : 'en');
   if (quer === 'en') setLang('en', !!q);
 } else langBtn.hidden = true;
+/* link direto para uma seção (#rotas etc.): a página muda de altura ao carregar (língua, fotos), então volta para a seção no fim */
+{
+  const alvo = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (alvo) addEventListener('load', () => setTimeout(() => alvo.scrollIntoView({behavior: 'instant'}), 0), {once: true});
+}
 
 addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); } });
 

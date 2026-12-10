@@ -62,6 +62,10 @@
   .logo img{width:52px;height:auto}
   .logo small{display:block;font-weight:600;font-size:.62rem;letter-spacing:.16em;color:var(--prata);margin-top:3px}
   @media (max-width:560px){.logo small{display:none}.logo{font-size:.98rem}}
+  .logo span{white-space:nowrap}
+  .burger,.lang{flex-shrink:0}
+  .place b{white-space:nowrap}
+  @media (max-width:380px){.logo{gap:.5rem;font-size:.9rem}.logo img{width:40px}.lang{min-width:40px;padding:0 .5rem;margin-right:.2rem}nav{gap:.5rem}}
   .menu{display:flex;gap:1.4rem;align-items:center;font-size:.93rem;font-weight:500;white-space:nowrap}
   .menu a:not(.btn){padding:.6rem 0;opacity:.9}
   .menu a:not(.btn):hover{opacity:1;color:#9cc0f5}
