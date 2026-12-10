@@ -16,10 +16,10 @@ src = open(os.path.join(ROOT, 'docs', 'make_en.py'), encoding='utf-8').read()
 ns = {}
 exec(src[src.index('PAIRS = ['):src.index('\n]\n', src.index('PAIRS = [')) + 3], ns)
 HEAD_EN = [
-    ('<title>Grupo Almeida Transportes · Operador logístico em Contagem/MG para todo o Brasil e Mercosul</title>',
-     '<title>Grupo Almeida Transportes · Road freight from Minas Gerais to all of Brazil and Mercosur</title>'),
-    ('content="Há 18 anos no transporte rodoviário de cargas. Agro, indústria, cargas indivisíveis e dedicadas, em zona urbana ou rural, para todo o Brasil e o Mercosul."',
-     'content="18 years in road freight. Agribusiness, industry, oversized and dedicated loads, in cities or the countryside, across Brazil and Mercosur."'),
+    ('<title>Grupo Almeida Transportes · Inteligência em transporte, de Contagem/MG para todo o Brasil e o Mercosul</title>',
+     '<title>Grupo Almeida Transportes · Transport intelligence, from Minas Gerais to all of Brazil and Mercosur</title>'),
+    ('content="Inteligência em transporte há 18 anos: planejamento e execução para o agro e a indústria, cargas indivisíveis e dedicadas, em zona urbana ou rural, para todo o Brasil e o Mercosul."',
+     'content="Transport intelligence for 18 years: planning and execution for agribusiness and industry, oversized and dedicated loads, in cities or the countryside, across Brazil and Mercosur."'),
     ('content="Grupo Almeida Transportes · Sua carga na estrada certa"', 'content="Grupo Almeida Transportes · Your cargo on the right road"'),
     ('content="Agro, indústria, cargas indivisíveis e dedicadas. Brasil e Mercosul, zona urbana ou rural."',
      'content="Agribusiness, industry, oversized and dedicated loads. Brazil and Mercosur, cities or countryside."'),

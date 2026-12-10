@@ -24,6 +24,7 @@ Feito em 10/12/2026 na mesma lógica do site do Recanto Almeida (`KelvinSantos-p
   - `#carga` "O que você precisa levar?": 5 tipos; a resposta mostra como a empresa leva, o que avalia antes de sair e um "Já feito" real; ajusta o filtro das fotos, a aba de serviço, a rota do mapa e a mensagem de todos os botões de WhatsApp (dados em `PF` e `TXT.*.perfis`).
   - Motion (pesquisa no Pinterest): letreiros gigantes vazados que deslizam (`.bigword`), cartões com inclinação 3D no mouse (`.tilt`), zoom no vídeo do topo ao rolar. Tudo desligado com "reduzir movimento".
   - Ideia guardada para depois: "modo campo" (versão leve para sinal fraco).
+- **Posicionamento (Kelvin, 10/12/2026): empresa de inteligência em transporte, cara de solução em logística e transporte, não de "operador".** Cabeçalho: "INTELIGÊNCIA EM TRANSPORTE"; rodapé: "SOLUÇÕES EM LOGÍSTICA E TRANSPORTE"; menu e seção "Soluções" (era Serviços). A imagem oficial do logo (`img/logo-branco.png`) traz "OPERADOR LOGÍSTICO E TRANSPORTES" escrito: não usar no site; mudar a marca é decisão do cliente.
 - Sem janela flutuante de atendimento (Kelvin: "atrapalha", 10/12/2026). Rodapé com "Voltar ao topo".
 
 ## Confirmado (site atual e Instagram, 10/12/2026)

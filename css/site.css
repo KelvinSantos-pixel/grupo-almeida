@@ -467,3 +467,9 @@
   .lang-menu button:hover,.lang-menu button:focus-visible{background:var(--gelo)}
   .lang-menu button[aria-current="true"]{color:var(--azul);font-weight:800}
   .lang-menu button[aria-current="true"]::after{content:"✓"}
+
+  /* rodapé: símbolo + nome em texto (a imagem oficial traz "operador logístico") */
+  .f-logo{margin-bottom:1rem;color:#fff;max-width:none}
+  .f-logo small{display:block}
+  footer .f-logo img{width:52px;height:auto;margin:0}
+  footer .f-logo span{white-space:normal}
