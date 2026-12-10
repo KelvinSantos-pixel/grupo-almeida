@@ -1,0 +1,36 @@
+# CONTEXTO · Site Grupo Almeida Transportes
+
+Transportadora / operador logístico com sede em Contagem/MG. Instagram @grupoalmeida.transpotes, site atual grupoalmeidatransportes.com.br.
+Feito em 10/12/2026 na mesma lógica do site do Recanto Almeida (`KelvinSantos-pixel/recanto-almeida`), com as cores da logo.
+
+## Estado
+- Rascunho local, **não publicado** e sem repositório. Publicar só com o "sim" do Kelvin, depois das 17 verificações.
+- `docs/planejamento.md` — os 6 documentos. `docs/index-v1.html` = cópia da versão 1 (com cotação).
+- **Objetivo (Kelvin, 10/12/2026): mostrar a empresa e gerar valor ao cliente. NÃO é site de orçamento** — sem formulário de cotação; contato só por WhatsApp/telefone/e-mail.
+
+## Onde está cada coisa
+- `index.html` — site inteiro (CSS e JS dentro). WhatsApp no topo do `<script>` final (`WA`).
+- Seções (v2): topo com vídeo `midia/hero.mp4` (botão pausar; parado com "reduzir movimento") e link de rastreio, faixa de números, faixa "O que você procura?" (4 atalhos: Serviços, Rastrear, Pedir coleta, WhatsApp; ideia do site jfaeletronicos.com), galeria `#frota` com filtros e ampliada com setas (array `FOTOS`), abas de serviço `#servicos`, mapa de rotas reais `#rotas` (array `ROTAS`, legendas do Instagram), "Mais que frete" `#vitrine` (carreta personalizada para feira), linha do tempo `#entrega`, quem somos `#sobre` com valores clicáveis, rastreio `#rastreio`, dúvidas com busca + glossário + portais, contato, barra no celular (Rastrear | Falar com a gente).
+- Rastreio: envia `nf_numero` + `pesquisar_nf` por POST para `https://www.grupoalmeidatransportes.com.br/`, em nova aba. Depende do sistema atual continuar no ar.
+- `img/` — logo do site atual (`logo.png`, `logo-marca.png`, `logo-branco.png` feita aqui para fundo escuro, `icone.png`), fotos do site atual (`hero-tanque`, `tubos`, `munck-tubos`, `munck-vermelho`, `bitrem`, `tanques-inox`) e miniaturas de posts do Instagram (`estrutura`, `tanque-2`, `agro-maquinas`, `conteiner`, `agrishow`, 640 px, baixa resolução). `og.jpg` = imagem de compartilhamento.
+- `fonts/` — Figtree (a mesma do Recanto), em todo o site.
+- Cores da logo: azul `#1f6bd6`, azul-escuro `#163a78`, marinho `#0b1628`, prata `#aeb4bd` (degradê `--metal`), gelo `#f2f5f9`.
+
+- Sem janela flutuante de atendimento (Kelvin: "atrapalha", 10/12/2026). Rodapé com "Voltar ao topo".
+
+## Confirmado (site atual e Instagram, 10/12/2026)
+- "Há 18 anos" (bio do Instagram; o site de 2024 dizia "mais de 16"). Brasil e Mercosul. Zona rural ou urbana, dedicada ou fracionada (no Instagram).
+- Sede: Rua Tinguassu, 472, Novo Eldorado, Contagem/MG, CEP 32341-210. Pontos de apoio em Curitiba/PR, Salvador/BA e Manaus/AM.
+- Agro, indústria, cargas indivisíveis e dedicadas. **Carga fracionada fica fora do site (Kelvin, 10/12/2026).** Missão e valores do site atual.
+- (31) 98446-7200 e (31) 99122-4323, os dois como WhatsApp (decisão do Kelvin, 10/12/2026). Nos formulários a pessoa escolhe para qual enviar; o 98446-7200 vem marcado e é o do botão flutuante, administrativo@grupoalmeidatransportes.com.br.
+
+## Falta confirmar com o cliente
+- PABX (31) 3965-3088 (tirado do fim de um reel; está no contato e no rodapé). Monitoramento (31) 98804-0242 (post de jan/2025) não foi usado no site.
+- Texto dos valores clicáveis (explicação curta de cada valor foi escrita aqui, não veio do site deles).
+- CNPJ / razão social para o rodapé.
+- Tipos de veículo da frota (o painel só sugere o tipo que costuma atender e avisa que é estimativa), se têm munck próprio, armazenagem.
+- Depoimentos (estão num destaque do Instagram que pede login) e fotos em alta resolução.
+- Se o rastreio por POST de outro endereço funciona no sistema deles.
+
+## Não usar
+- Preço, prazo ou número de entregas/clientes sem confirmação. Depoimentos inventados.

@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo Almeida Transportes · Operador logístico em Contagem/MG para todo o Brasil e Mercosul</title>
+<meta name="description" content="Há 18 anos no transporte rodoviário de cargas. Agro, indústria, cargas indivisíveis, fracionadas e dedicadas, em zona urbana ou rural, para todo o Brasil e o Mercosul. Rastreie sua carga pela nota fiscal ou peça sua cotação pelo WhatsApp.">
+<meta property="og:title" content="Grupo Almeida Transportes · Sua carga na estrada certa">
+<meta property="og:description" content="Agro, indústria, cargas indivisíveis, fracionadas e dedicadas. Brasil e Mercosul, zona urbana ou rural.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#0b1628">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" href="img/hero-tanque.webp" as="image" fetchpriority="high">
+<link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  document.documentElement.classList.add('js');
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovingCompany",
+  "name": "Grupo Almeida Transportes",
+  "description": "Operador logístico e transportes: agro, indústria, cargas indivisíveis, fracionadas e dedicadas, em todo o Brasil e no Mercosul.",
+  "telephone": ["+55 31 98446-7200", "+55 31 99122-4323"],
+  "email": "administrativo@grupoalmeidatransportes.com.br",
+  "address": {"@type":"PostalAddress","streetAddress":"Rua Tinguassu, 472, Novo Eldorado","postalCode":"32341-210","addressLocality":"Contagem","addressRegion":"MG","addressCountry":"BR"},
+  "areaServed": ["Brasil","Mercosul"],
+  "sameAs": ["https://www.instagram.com/grupoalmeida.transpotes/"]
+}
+</script>
+<style>
+  @font-face{font-family:'Figtree';font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/figtree-latin-wght-normal.woff2) format('woff2-variations')}
+  :root{
+    --azul:#1f6bd6; --azul-deep:#163a78; --azul-soft:#e4edfb; --marinho:#0b1628; --marinho-2:#13223a;
+    --prata:#aeb4bd; --prata-2:#e6e9ee; --gelo:#f2f5f9; --white:#ffffff; --ink:#0f1a2b; --muted:#4f5b6d;
+    --line:rgba(15,26,43,.12); --line-dark:rgba(255,255,255,.14);
+    --metal:linear-gradient(135deg,#f4f6f8 0%,#aeb4bd 38%,#e9ecf0 55%,#8e959f 100%);
+    --text:'Figtree', system-ui, sans-serif;
+    --r-lg:28px; --r-md:18px;
+    --ease:cubic-bezier(.4,0,.2,1); --ease-out:cubic-bezier(.16,1,.3,1); --t-quick:180ms; --t-std:520ms;
+    --glass:color-mix(in oklch, var(--white) 70%, transparent);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scrollbar-color:var(--prata) var(--gelo);caret-color:var(--azul)}
+  body{font-family:var(--text);font-size:17px;color:var(--ink);background:var(--gelo);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;height:auto;display:block}
+  ::selection{background:var(--azul);color:#fff}
+  a{color:inherit;text-decoration:none;text-underline-offset:.2em}
+  :focus-visible{outline:2px solid var(--azul);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,90vw);margin-inline:auto}
+  h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+  h2{font-size:clamp(2rem,4.4vw,3.3rem)}
+  h2 em,h1 em,h3 em{font-style:normal;color:var(--azul)}
+  section{padding:clamp(56px,7vw,96px) 0}
+  p{max-width:62ch}
+  .kicker{display:inline-flex;align-items:center;gap:.6em;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:.9rem}
+  .kicker::before{content:"";width:26px;height:2px;background:var(--metal)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* botões */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;padding:1em 1.7em;border-radius:12px;font-weight:700;font-size:.95rem;cursor:pointer;border:0;font-family:inherit;
+    transition:background var(--t-quick) var(--ease),color var(--t-quick) var(--ease),border-color var(--t-quick) var(--ease),transform var(--t-quick) var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn svg{width:18px;height:18px;flex-shrink:0}
+  .btn-primary{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,var(--azul),var(--azul-deep))}
+  .btn-primary::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.3) 50%,transparent 70%);transform:translateX(-120%);animation:sheen 5.5s var(--ease) 2s infinite}
+  @keyframes sheen{0%{transform:translateX(-120%)}22%,100%{transform:translateX(120%)}}
+  .btn-primary:hover{background:linear-gradient(120deg,var(--azul-deep),var(--marinho))}
+  .btn-line{border:1px solid var(--line);color:var(--ink);background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .btn-line:hover{border-color:var(--azul);color:var(--azul-deep)}
+  .btn-wa{background:#1f9d55;color:#fff}
+  .btn-wa:hover{background:#17803f}
+  .on-dark .btn-line{color:#fff;border-color:var(--line-dark);background:rgba(255,255,255,.06)}
+  .on-dark .btn-line:hover{border-color:#fff;color:#fff}
+
+  /* cabeçalho */
+  header{position:fixed;inset:0 0 auto;z-index:50;padding:16px 0;transition:background .35s,padding .35s,box-shadow .35s;color:#fff}
+  header.scrolled{background:rgba(11,22,40,.82);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);padding:9px 0;box-shadow:0 1px 0 var(--line-dark)}
+  nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  .logo{display:flex;align-items:center;gap:.7rem;line-height:1.05;font-weight:800;letter-spacing:.04em;font-size:1.05rem}
+  .logo img{width:52px;height:auto}
+  .logo small{display:block;font-weight:600;font-size:.62rem;letter-spacing:.16em;color:var(--prata);margin-top:3px}
+  @media (max-width:560px){.logo small{display:none}.logo{font-size:.98rem}}
+  .menu{display:flex;gap:1.5rem;align-items:center;font-size:.93rem;font-weight:500;white-space:nowrap}
+  .menu a:not(.btn){padding:.6rem 0;opacity:.9}
+  .menu a:not(.btn):hover{opacity:1;color:#9cc0f5}
+  .menu .btn{padding:.7em 1.2em}
+  .burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative;z-index:60}
+  .burger span{display:block;width:24px;height:2px;background:#fff;margin:6px auto;transition:.3s}
+  @media (max-width:1080px){
+    .burger{display:block}
+    .menu{position:fixed;inset:0;flex-direction:column;justify-content:center;gap:1.3rem;font-size:1.5rem;font-weight:700;background:var(--marinho);transform:translateY(-100%);transition:transform var(--t-std) var(--ease);visibility:hidden}
+    .menu.open{transform:none;visibility:visible}
+    .menu .btn{font-size:1rem}
+    .burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+    .burger.open span:nth-child(2){opacity:0}
+    .burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  }
+
+  /* topo */
+  .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;color:#fff;overflow:hidden;background:var(--marinho)}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:40% 60%;transform:scale(1.08);animation:kb 18s var(--ease) forwards}
+  @keyframes kb{to{transform:scale(1)}}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(11,22,40,.94) 0%,rgba(11,22,40,.78) 45%,rgba(11,22,40,.35) 100%),linear-gradient(0deg,rgba(11,22,40,.7),transparent 40%)}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,72px);align-items:center}
+  .place{display:inline-flex;gap:.7em;align-items:center;font-size:.85rem;background:rgba(255,255,255,.08);border:1px solid var(--line-dark);padding:.45em 1em .45em .5em;border-radius:999px;margin-bottom:1.4rem}
+  .place b{background:var(--azul);padding:.2em .75em;border-radius:999px;font-weight:700}
+  .hero h1{font-size:clamp(2.4rem,4.8vw,4.1rem);margin-bottom:1.2rem}
+  .ln{padding-bottom:.06em}
+  .hero h1 em{background:linear-gradient(90deg,#7fb0f7,#fff 60%,#c9ced6);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .ln{display:block;overflow:hidden}
+  .ln>span{display:inline-block;animation:up .9s var(--ease-out) both}
+  .ln:nth-child(2)>span{animation-delay:.1s}.ln:nth-child(3)>span{animation-delay:.2s}
+  @keyframes up{from{transform:translateY(105%)}}
+  .lead{font-size:1.12rem;color:#d4dbe6;margin-bottom:1.5rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chips span{font-size:.82rem;font-weight:600;padding:.45em .95em;border-radius:999px;border:1px solid var(--line-dark);background:rgba(255,255,255,.05)}
+
+  /* cartão do topo */
+  .quick{background:var(--white);color:var(--ink);border-radius:var(--r-lg);padding:10px;box-shadow:0 30px 80px -20px rgba(0,0,0,.55)}
+  .q-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--gelo);border-radius:20px;padding:5px}
+  .q-tabs button{font:inherit;font-weight:700;font-size:.92rem;border:0;background:none;padding:.8em;border-radius:15px;cursor:pointer;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:.5em}
+  .q-tabs button svg{width:17px;height:17px}
+  .q-tabs button[aria-selected="true"]{background:var(--white);color:var(--azul-deep);box-shadow:0 2px 8px rgba(15,26,43,.08)}
+  .q-panel{padding:20px 16px 14px}
+  .q-panel h2{font-size:1.45rem;margin-bottom:.25rem}
+  .q-sub{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+  label{display:block;font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:.75rem}
+  label small{font-weight:500}
+  input,select,textarea{display:block;width:100%;margin-top:.35rem;font:inherit;font-size:1rem;color:var(--ink);background:var(--gelo);border:1px solid transparent;border-radius:12px;padding:.8em .95em;transition:border-color var(--t-quick),background var(--t-quick)}
+  input:focus,select:focus,textarea:focus{outline:0;border-color:var(--azul);background:#fff}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .err{font-size:.85rem;color:#b3261e;min-height:1.2em;margin:.1rem 0 .5rem;font-weight:600}
+  .quick .btn{width:100%}
+  .q-more{display:block;text-align:center;font-size:.85rem;color:var(--azul-deep);margin-top:.8rem;font-weight:600}
+  .q-more:hover{text-decoration:underline}
+  .q-note{font-size:.78rem;color:var(--muted);margin-top:.7rem}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{min-height:auto}}
+
+  /* faixa de confiança */
+  .trust{background:var(--marinho);color:#fff;border-top:1px solid var(--line-dark)}
+  .trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:30px 0}
+  .trust-row div{padding-left:1rem;border-left:2px solid;border-image:var(--metal) 1}
+  .trust strong{display:block;font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+  .trust span{font-size:.88rem;color:#b9c3d2}
+  @media (max-width:760px){.trust-row{grid-template-columns:1fr 1fr;row-gap:1.4rem}}
+
+  /* galeria */
+  .gallery-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2rem}
+  .gallery-head p{color:var(--muted)}
+  .rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,calc((100vw - 1180px)/2)) 18px;scrollbar-width:thin}
+  .shot{flex:0 0 auto;width:clamp(250px,30vw,370px);scroll-snap-align:start;position:relative;border-radius:var(--r-md);overflow:hidden;cursor:zoom-in;background:var(--marinho);aspect-ratio:4/5}
+  .shot img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease-out)}
+  .shot:hover img,.shot:focus-visible img{transform:scale(1.05)}
+  .shot figcaption{position:absolute;inset:auto 0 0;padding:44px 18px 16px;color:#fff;font-size:.88rem;background:linear-gradient(0deg,rgba(11,22,40,.92),transparent)}
+  .shot figcaption b{display:block;font-size:1.08rem}
+  dialog.lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);margin:auto}
+  dialog.lb::backdrop{background:rgba(11,22,40,.9)}
+  .lb-in{background:#fff;border-radius:var(--r-lg);overflow:hidden;display:grid;grid-template-columns:1.4fr 1fr}
+  .lb-in img{width:100%;height:100%;max-height:80vh;object-fit:cover}
+  .lb-txt{padding:28px;display:flex;flex-direction:column;gap:.9rem}
+  .lb-txt h3{font-size:1.6rem}
+  .lb-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:1.4rem;cursor:pointer}
+  @media (max-width:760px){.lb-in{grid-template-columns:1fr}.lb-in img{max-height:50vh}}
+
+  /* serviços em abas */
+  .head{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;margin-bottom:2.2rem}
+  .head p{color:var(--muted)}
+  @media (max-width:800px){.head{grid-template-columns:1fr}}
+  .tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .tabs button{font:inherit;font-weight:700;font-size:.92rem;padding:.75em 1.2em;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);transition:all var(--t-quick)}
+  .tabs button:hover{border-color:var(--azul)}
+  .tabs button[aria-selected="true"]{background:var(--marinho);color:#fff;border-color:var(--marinho)}
+  .sv-panel{display:grid;grid-template-columns:1fr 1.1fr;background:#fff;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
+  .sv-panel[hidden]{display:none}
+  .sv-pic{position:relative;min-height:380px;background:var(--marinho)}
+  .sv-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .sv-pic figcaption{position:absolute;left:16px;bottom:16px;background:rgba(11,22,40,.8);color:#fff;font-size:.8rem;font-weight:600;padding:.45em .9em;border-radius:999px}
+  .sv-body{padding:clamp(24px,4vw,44px)}
+  .sv-body h3{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-bottom:.8rem}
+  .sv-body>p{color:var(--muted);margin-bottom:1.1rem}
+  .ticks{list-style:none;display:grid;gap:.55rem;margin-bottom:1.3rem}
+  .ticks li{display:flex;gap:.7rem;align-items:flex-start}
+  .ticks li::before{content:"";flex:0 0 20px;height:20px;margin-top:2px;border-radius:6px;background:var(--azul-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f6bd6' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/13px no-repeat}
+  .ideal{font-size:.86rem;background:var(--gelo);border-radius:12px;padding:.8em 1em;margin-bottom:1.3rem}
+  .ideal b{color:var(--azul-deep)}
+  .cta-row{display:flex;gap:.6rem;flex-wrap:wrap}
+  @media (max-width:800px){.sv-panel{grid-template-columns:1fr}.sv-pic{min-height:240px}}
+
+  /* linha do tempo da entrega */
+  .route{background:var(--marinho);color:#fff;position:relative;overflow:hidden}
+  .route .head p{color:#b9c3d2}
+  .road{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;margin-top:1rem}
+  .road::before{content:"";position:absolute;left:4%;right:4%;top:27px;height:4px;border-radius:4px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 22px,transparent 22px 38px)}
+  .road .fill{position:absolute;left:4%;top:27px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--azul),#7fb0f7);width:0;transition:width .7s var(--ease-out)}
+  .stop{position:relative;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-align:center;padding:0 .3rem}
+  .stop .dot{width:58px;height:58px;margin:0 auto .7rem;border-radius:50%;display:grid;place-items:center;background:var(--marinho-2);border:2px solid rgba(255,255,255,.2);transition:all var(--t-quick)}
+  .stop .dot svg{width:24px;height:24px}
+  .stop b{display:block;font-size:.95rem}
+  .stop small{color:#9fb0c6;font-size:.8rem}
+  .stop[aria-pressed="true"] .dot{background:var(--azul);border-color:#9cc0f5;transform:scale(1.08);box-shadow:0 0 0 8px rgba(31,107,214,.2)}
+  .truck{position:absolute;top:8px;left:4%;width:44px;transition:left .7s var(--ease-out);pointer-events:none;display:none}
+  .stop-card{margin-top:2.2rem;display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:start;background:rgba(255,255,255,.05);border:1px solid var(--line-dark);border-radius:var(--r-lg);padding:clamp(20px,3vw,32px)}
+  .stop-card .n{font-size:3.2rem;font-weight:800;line-height:1;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stop-card h3{font-size:1.5rem;margin-bottom:.4rem}
+  .stop-card p{color:#cfd8e4}
+  .stop-card .tip{margin-top:.8rem;font-size:.9rem;color:#9cc0f5}
+  @media (max-width:700px){
+    .road{grid-template-columns:1fr;gap:.2rem}.road::before,.road .fill{display:none}
+    .stop{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:center;text-align:left;padding:.4rem 0}
+    .stop .dot{margin:0;width:48px;height:48px}
+  }
+
+  /* monte sua cotação */
+  .plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start}
+  .plan-form{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3vw,32px)}
+  fieldset{border:0;margin-bottom:1.4rem}
+  legend{font-weight:800;font-size:1.02rem;margin-bottom:.7rem;display:flex;align-items:center;gap:.6rem;width:100%}
+  legend output{margin-left:auto;font-weight:800;color:var(--azul)}
+  .pl-n{width:26px;height:26px;border-radius:8px;background:var(--marinho);color:#fff;display:grid;place-items:center;font-size:.8rem}
+  .pills{display:flex;flex-wrap:wrap;gap:.45rem}
+  .pills input,.seg input,.tog input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;margin:0;padding:0}
+  .pills label,.seg label{margin:0;font-size:.88rem;font-weight:600;color:var(--ink);padding:.6em 1em;border-radius:10px;border:1px solid var(--line);cursor:pointer;background:var(--gelo);transition:all var(--t-quick)}
+  .pills input:checked+label,.seg input:checked+label{background:var(--azul);color:#fff;border-color:var(--azul)}
+  .pills input:focus-visible+label,.seg input:focus-visible+label,.tog input:focus-visible+span{outline:2px solid var(--azul);outline-offset:2px}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}
+  .seg label{text-align:center}
+  input[type=range]{padding:0;background:none;accent-color:var(--azul);height:30px;border:0}
+  .pl-h{font-size:.8rem;color:var(--muted)}
+  .tog{display:flex;align-items:center;gap:.7rem;margin:0 0 .55rem;font-size:.95rem;font-weight:600;color:var(--ink);cursor:pointer}
+  .tog span{display:flex;align-items:center;gap:.7rem}
+  .tog span::before{content:"";width:42px;height:24px;border-radius:999px;background:var(--prata-2);flex-shrink:0;transition:background var(--t-quick);box-shadow:inset 0 0 0 1px var(--line)}
+  .tog span::after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;margin-left:3px;transition:transform var(--t-quick) var(--ease);box-shadow:0 1px 3px rgba(0,0,0,.25)}
+  .tog input:checked+span::before{background:var(--azul)}
+  .tog input:checked+span::after{transform:translateX(18px)}
+  .plan-out{position:sticky;top:90px;background:var(--marinho);color:#fff;border-radius:var(--r-lg);padding:clamp(22px,3vw,34px);overflow:hidden}
+  .plan-out::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(31,107,214,.45),transparent 70%)}
+  .po-k{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#9cc0f5;font-weight:700}
+  .po-veh{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0 .4rem}
+  .po-meta{color:#b9c3d2;font-size:.92rem;margin-bottom:1rem}
+  .po-badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem}
+  .po-badges span{font-size:.78rem;font-weight:700;padding:.35em .8em;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--line-dark)}
+  .po-t{font-weight:800;margin-bottom:.5rem}
+  .po-list{list-style:none;display:grid;gap:.45rem;margin-bottom:1.3rem;font-size:.93rem;color:#dbe3ee}
+  .po-list li{display:flex;gap:.6rem}
+  .po-list li::before{content:"";flex:0 0 8px;height:8px;margin-top:.5em;border-radius:2px;background:var(--azul)}
+  .po-cta{display:flex;flex-wrap:wrap;gap:.6rem}
+  .po-warn{font-size:.78rem;color:#9fb0c6;margin-top:1rem}
+  @media (max-width:860px){.plan-grid{grid-template-columns:1fr}.plan-out{position:relative;top:0}}
+
+  /* onde estamos */
+  .bases{display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:stretch}
+  .map{position:relative;background:var(--marinho);border-radius:var(--r-lg);overflow:hidden;min-height:420px}
+  .map svg{position:absolute;inset:0;width:100%;height:100%}
+  .map .lbl{font:700 13px var(--text);fill:#fff}
+  .map .sub{font:500 11px var(--text);fill:#9fb0c6}
+  .pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+  .dash{stroke-dasharray:6 8;animation:dash 1.6s linear infinite}
+  @keyframes dash{to{stroke-dashoffset:-28}}
+  .base-list{display:grid;gap:.8rem}
+  .base{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:center}
+  .base .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--azul-soft);color:var(--azul)}
+  .base .ic svg{width:22px;height:22px}
+  .base b{display:block}
+  .base span{font-size:.88rem;color:var(--muted)}
+  .base.hq{background:var(--marinho);color:#fff;border-color:var(--marinho)}
+  .base.hq span{color:#b9c3d2}
+  .base.hq .ic{background:var(--azul);color:#fff}
+  @media (max-width:860px){.bases{grid-template-columns:1fr}.map{min-height:340px}}
+
+  /* sobre */
+  .about{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,5vw,64px);align-items:center}
+  .about-pics{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .about-pics img{border-radius:var(--r-md);aspect-ratio:3/4;object-fit:cover;width:100%}
+  .about-pics img:first-child{margin-top:40px}
+  .about-badge{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);background:#fff;border-radius:16px;padding:.8rem 1.2rem;box-shadow:0 18px 40px -12px rgba(11,22,40,.35);display:flex;align-items:center;gap:.8rem;white-space:nowrap}
+  .about-badge strong{font-size:2rem;font-weight:800;color:var(--azul)}
+  .about-badge span{font-size:.85rem;line-height:1.25;color:var(--muted)}
+  .about-txt p{color:var(--muted);margin-bottom:1rem}
+  .mv{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.4rem}
+  .mv div{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:1.1rem 1.2rem}
+  .mv b{display:block;margin-bottom:.3rem;color:var(--azul-deep)}
+  .mv p{font-size:.92rem;margin:0}
+  @media (max-width:860px){.about{grid-template-columns:1fr}.mv{grid-template-columns:1fr}}
+
+  /* frase */
+  .quote{background:var(--metal);text-align:center}
+  .quote p{margin:0 auto;font-size:clamp(1.5rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.02em;line-height:1.15;max-width:26ch;color:var(--marinho)}
+  .quote cite{display:block;margin-top:1rem;font-style:normal;font-weight:600;color:var(--azul-deep)}
+
+  /* cotação completa */
+  .booking{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,56px);align-items:start}
+  .booking-side p{color:var(--muted);margin-bottom:1rem}
+  .side-list{list-style:none;display:grid;gap:.8rem;margin:1.2rem 0}
+  .side-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.95rem}
+  .side-list li b{flex:0 0 30px;height:30px;border-radius:9px;background:var(--marinho);color:#fff;display:grid;place-items:center;font-size:.85rem}
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3vw,34px)}
+  .form-card .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+  .form-card .tog{margin:.2rem 0 .8rem}
+  .dest{margin:.2rem 0 .6rem}.dest legend{font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:.4rem}
+  .seg2{grid-template-columns:1fr 1fr}.seg2 label{font-size:.85rem;padding:.6em .4em;white-space:nowrap}
+  .lgpd{font-size:.8rem;color:var(--muted);margin-top:.8rem}
+  @media (max-width:860px){.booking{grid-template-columns:1fr}}
+  @media (max-width:520px){.form-card .row,.two{grid-template-columns:1fr}}
+
+  /* rastreio destacado */
+  .track{background:linear-gradient(120deg,var(--azul-deep),var(--marinho));color:#fff;border-radius:var(--r-lg);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;position:relative;overflow:hidden}
+  .track::after{content:"";position:absolute;right:-40px;bottom:-80px;width:300px;height:300px;background:url(img/logo-marca.png) center/contain no-repeat;opacity:.07}
+  .track h2{font-size:clamp(1.7rem,3.2vw,2.5rem);margin-bottom:.5rem}
+  .track p{color:#cfd8e4}
+  .track form{display:flex;gap:.6rem;position:relative;z-index:1}
+  .track input{margin:0;background:rgba(255,255,255,.95)}
+  .track .btn{flex-shrink:0}
+  .track .err{color:#ffb4ab}
+  @media (max-width:760px){.track{grid-template-columns:1fr}.track form{flex-direction:column}}
+
+  /* dúvidas */
+  .faq{max-width:860px;margin-inline:auto}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);margin-bottom:.7rem;overflow:hidden}
+  .faq summary{cursor:pointer;list-style:none;padding:1.1rem 1.3rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:1.5rem;font-weight:400;color:var(--azul);transition:transform var(--t-quick)}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{padding:0 1.3rem 1.2rem;color:var(--muted)}
+
+  /* portais */
+  .portals{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+  .portal{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:1.3rem;display:flex;flex-direction:column;gap:.4rem;transition:border-color var(--t-quick),transform var(--t-quick)}
+  .portal:hover{border-color:var(--azul);transform:translateY(-3px)}
+  .portal b{font-size:1.05rem}
+  .portal span{font-size:.9rem;color:var(--muted)}
+  .portal i{font-style:normal;color:var(--azul);font-weight:700;font-size:.88rem;margin-top:auto}
+  @media (max-width:760px){.portals{grid-template-columns:1fr}}
+
+  /* contato e rodapé */
+  .contact{background:var(--marinho);color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+  .contact h2{margin-bottom:1rem}
+  .contact p{color:#b9c3d2;margin-bottom:1.5rem}
+  .c-list{display:grid;gap:.8rem}
+  .c-item{display:flex;gap:.9rem;align-items:center;padding:1rem 1.1rem;border:1px solid var(--line-dark);border-radius:var(--r-md);background:rgba(255,255,255,.04);transition:border-color var(--t-quick)}
+  a.c-item:hover{border-color:#9cc0f5}
+  .c-item svg{width:22px;height:22px;flex-shrink:0;color:#9cc0f5}
+  .c-item small{display:block;color:#9fb0c6;font-size:.8rem}
+  .contact-grid>*,.c-item span{min-width:0;overflow-wrap:anywhere}
+  footer{background:#070f1c;color:#9fb0c6;font-size:.88rem;padding:44px 0 100px}
+  .f-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem}
+  .f-grid img{width:150px;margin-bottom:1rem}
+  footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;font-weight:700;letter-spacing:0}
+  footer ul{list-style:none;display:grid;gap:.4rem}
+  footer a:hover{color:#fff}
+  .f-legal{border-top:1px solid var(--line-dark);margin-top:2rem;padding-top:1.4rem;font-size:.8rem}
+  @media (max-width:860px){.contact-grid,.f-grid{grid-template-columns:1fr}}
+  @media (min-width:900px){footer{padding-bottom:44px}}
+
+  /* WhatsApp flutuante e barra do celular */
+  .wa-float{position:fixed;right:20px;bottom:20px;z-index:40;width:60px;height:60px;border-radius:50%;background:#1f9d55;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -6px rgba(31,157,85,.6);transition:transform var(--t-quick)}
+  .wa-float:hover{transform:scale(1.07)}
+  .wa-float svg{width:30px;height:30px}
+  .mbar{display:none}
+  @media (max-width:899px){
+    .wa-float{display:none}
+    .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,22,40,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transform:translateY(110%);transition:transform var(--t-std) var(--ease)}
+    .mbar.show{transform:none}
+    .mbar .btn{padding:.85em .6em;font-size:.9rem}
+  }
+
+  /* aparecer ao rolar */
+  .js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+  .js [data-reveal].in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .js [data-reveal]{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></g></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></g></symbol>
+  <symbol id="i-road" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 21 10 3M17 21 14 3M12 6v2M12 11v2M12 16v2"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9 17.5 20 6.5"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></g></symbol>
+</svg>
+
+<a href="#top" class="sr">Pular para o conteúdo</a>
+<header>
+  <nav class="wrap" aria-label="Principal">
+    <a href="#top" class="logo" aria-label="Grupo Almeida, voltar ao início"><img src="img/logo-marca.png" alt="" width="52" height="40"><span>GRUPO ALMEIDA<small>OPERADOR LOGÍSTICO E TRANSPORTES</small></span></a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <div class="menu" id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#frota">Frota</a>
+      <a href="#entrega">Como funciona</a>
+      <a href="#bases">Onde estamos</a>
+      <a href="#rastreio">Rastreio</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#cotacao" class="btn btn-primary">Pedir cotação</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg"><img src="img/hero-tanque.webp" alt="" width="1600" height="954" fetchpriority="high"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="place"><b>18 anos</b>Contagem/MG · Brasil e Mercosul</p>
+        <h1><span class="ln"><span>Sua carga</span></span><span class="ln"><span>na estrada certa,</span></span><span class="ln"><span><em>da coleta à entrega.</em></span></span></h1>
+        <p class="lead">Transporte rodoviário para o agro e a indústria: cargas indivisíveis, fracionadas e dedicadas, em zona urbana ou rural. Saímos da região de BH para todo o Brasil e o Mercosul.</p>
+        <p class="chips"><span>Agro</span><span>Indústria</span><span>Cargas indivisíveis</span><span>Fracionada</span><span>Dedicada</span><span>Zona rural</span></p>
+      </div>
+      <div class="quick" id="quick">
+        <div class="q-tabs" role="tablist" aria-label="O que você precisa">
+          <button type="button" role="tab" id="qt-cot" aria-controls="qp-cot" aria-selected="true"><svg aria-hidden="true"><use href="#i-truck"/></svg>Cotar frete</button>
+          <button type="button" role="tab" id="qt-ras" aria-controls="qp-ras" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#i-search"/></svg>Rastrear carga</button>
+        </div>
+        <form class="q-panel" id="qp-cot" role="tabpanel" aria-labelledby="qt-cot" novalidate>
+          <h2>Para onde vai a carga?</h2>
+          <p class="q-sub">Mande os dados e receba a cotação pelo WhatsApp.</p>
+          <div class="two">
+            <label>Origem<input id="q-de" placeholder="Cidade/UF" autocomplete="off"></label>
+            <label>Destino<input id="q-para" placeholder="Cidade/UF" autocomplete="off"></label>
+          </div>
+          <label>Tipo de carga<select id="q-tipo"><option value="">Escolha</option><option>Agro</option><option>Industrial</option><option>Carga indivisível / excesso</option><option>Fracionada</option><option>Dedicada (lotação)</option><option>Não sei ainda</option></select></label>
+          <fieldset class="dest"><legend>Enviar para o WhatsApp</legend><div class="seg seg2"><input type="radio" name="qd" id="qd1" value="1" checked><label for="qd1">(31) 98446-7200</label><input type="radio" name="qd" id="qd2" value="2"><label for="qd2">(31) 99122-4323</label></div></fieldset>
+          <p class="err" id="q-err" role="alert"></p>
+          <a href="#" class="btn btn-wa" id="q-go" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir cotação</a>
+          <a href="#cotacao" class="q-more">Cotação completa, com peso e medidas ↓</a>
+        </form>
+        <form class="q-panel" id="qp-ras" role="tabpanel" aria-labelledby="qt-ras" method="post" action="https://www.grupoalmeidatransportes.com.br/" target="_blank" novalidate hidden>
+          <h2>Onde está minha carga?</h2>
+          <p class="q-sub">Digite o número da nota fiscal. O resultado abre no nosso sistema de rastreio.</p>
+          <label>Nº da nota fiscal<input name="nf_numero" id="r-nf" inputmode="numeric" placeholder="Ex.: 123456" autocomplete="off"></label>
+          <input type="hidden" name="pesquisar_nf" value="1">
+          <p class="err" id="r-err" role="alert"></p>
+          <button type="submit" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-search"/></svg>Rastrear</button>
+          <p class="q-note">Não achou? Fale com a gente no <a href="#" class="wa-link" data-msg="Olá! Não encontrei minha carga no rastreio. Pode me ajudar? NF: " style="color:var(--azul-deep);font-weight:700">WhatsApp</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap trust-row" data-reveal>
+      <div><strong>18 anos</strong><span>no transporte de cargas</span></div>
+      <div><strong>4 bases</strong><span>Contagem, Curitiba, Salvador e Manaus</span></div>
+      <div><strong>Brasil + Mercosul</strong><span>rotas nacionais e internacionais</span></div>
+      <div><strong>Urbana e rural</strong><span>a gente vai onde a carga está</span></div>
+    </div>
+  </div>
+
+  <section id="frota" aria-labelledby="t-frota">
+    <div class="wrap gallery-head">
+      <div>
+        <p class="kicker">Frota e operações</p>
+        <h2 id="t-frota">Carga de verdade, <em>na estrada todo dia</em></h2>
+      </div>
+      <p>Arraste para o lado ou toque na foto para ver maior. São fotos das nossas operações.</p>
+    </div>
+    <div class="rail" aria-label="Fotos das operações">
+      <figure class="shot" tabindex="0" data-title="Tanques industriais" data-desc="Tanque de grande porte em carreta, com amarração e sinalização. Carga industrial de volume, levada inteira." data-msg="Olá! Vi no site o transporte de tanques e quero uma cotação."><img src="img/hero-tanque.webp" alt="Cavalo mecânico com carreta levando um tanque verde de grande porte" loading="lazy"><figcaption><b>Tanques industriais</b>carga de grande volume</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Carga e descarga com munck" data-desc="Caminhão com guindaste (munck) para carregar e descarregar onde não tem empilhadeira, como obras e fazendas." data-msg="Olá! Preciso de transporte com munck. Pode me passar uma cotação?"><img src="img/munck-tubos.webp" alt="Caminhão com guindaste descarregando tubos corrugados de grande diâmetro" loading="lazy"><figcaption><b>Munck</b>carrega e descarrega no local</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Tubos de grande diâmetro" data-desc="Tubos corrugados amarrados na carreta e descarregados direto na obra, em terreno de chão batido." data-msg="Olá! Quero cotar o transporte de tubos."><img src="img/tubos.webp" alt="Carreta com tubos pretos de grande diâmetro sendo descarregados" loading="lazy"><figcaption><b>Tubos e obras</b>entrega no canteiro</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Máquinas agrícolas" data-desc="Implementos agrícolas embarcados em carreta prancha, levados até a fazenda pela estrada de terra." data-msg="Olá! Quero cotar o transporte de máquinas agrícolas."><img src="img/agro-maquinas.webp" alt="Carreta com implementos agrícolas em estrada de terra vermelha" loading="lazy"><figcaption><b>Agro</b>até a porteira da fazenda</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Bitrem baú" data-desc="Conjunto bitrem com baú fechado para carga seca protegida do tempo, em viagens longas." data-msg="Olá! Quero cotar uma carga dedicada em baú."><img src="img/bitrem.webp" alt="Cavalo mecânico branco com bitrem baú prateado" loading="lazy"><figcaption><b>Bitrem baú</b>carga seca protegida</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Contêineres" data-desc="Contêiner içado com munck e posicionado no lugar certo, sem precisar de outro equipamento." data-msg="Olá! Quero cotar o transporte de um contêiner."><img src="img/conteiner.webp" alt="Contêiner azul sendo içado por guindaste sobre a carreta" loading="lazy"><figcaption><b>Contêineres</b>içamento e entrega</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Estruturas metálicas" data-desc="Estruturas metálicas longas na carreta, com amarração para viajar seguro." data-msg="Olá! Quero cotar o transporte de estruturas metálicas."><img src="img/estrutura.webp" alt="Caminhão com carreta levando estruturas metálicas" loading="lazy"><figcaption><b>Estruturas metálicas</b>peças longas</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Reservatórios" data-desc="Reservatórios de aço inox empilhados e amarrados em carreta graneleira." data-msg="Olá! Quero cotar o transporte de reservatórios."><img src="img/tanques-inox.webp" alt="Caminhão com reservatórios de inox empilhados na carroceria" loading="lazy"><figcaption><b>Reservatórios</b>vários volumes numa viagem</figcaption></figure>
+      <figure class="shot" tabindex="0" data-title="Carga com munck em pátio" data-desc="Dois caminhões trabalhando juntos: um com munck, outro carregado, no pátio do cliente." data-msg="Olá! Quero uma cotação com munck."><img src="img/munck-vermelho.webp" alt="Caminhão vermelho com munck descarregando material metálico" loading="lazy"><figcaption><b>Operação no cliente</b>munck e carreta juntos</figcaption></figure>
+    </div>
+  </section>
+
+  <dialog class="lb" id="lb" aria-labelledby="lb-t">
+    <div class="lb-in">
+      <img id="lb-img" alt="">
+      <div class="lb-txt">
+        <h3 id="lb-t"></h3>
+        <p id="lb-d"></p>
+        <a class="btn btn-wa wa-link" id="lb-wa" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir cotação</a>
+      </div>
+    </div>
+    <button class="lb-close" id="lb-x" aria-label="Fechar">×</button>
+  </dialog>
+
+  <section id="servicos" aria-labelledby="t-serv" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Serviços</p><h2 id="t-serv">Qual é a <em>sua carga?</em></h2></div>
+        <p>Cada carga pede um caminhão, uma amarração e um cuidado diferentes. Escolha o tipo e veja como a gente trabalha.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Tipos de transporte"><button type="button" role="tab" id="tab-agro" aria-controls="sv-agro" aria-selected="true">Agro</button><button type="button" role="tab" id="tab-ind" aria-controls="sv-ind" aria-selected="false" tabindex="-1">Indústria</button><button type="button" role="tab" id="tab-indiv" aria-controls="sv-indiv" aria-selected="false" tabindex="-1">Cargas indivisíveis</button><button type="button" role="tab" id="tab-frac" aria-controls="sv-frac" aria-selected="false" tabindex="-1">Fracionada</button><button type="button" role="tab" id="tab-ded" aria-controls="sv-ded" aria-selected="false" tabindex="-1">Dedicada</button></div>
+
+      <div class="sv-panel" role="tabpanel" id="sv-agro" aria-labelledby="tab-agro">
+        <figure class="sv-pic"><img src="img/agro-maquinas.webp" alt="Carreta com máquinas agrícolas em estrada de terra" loading="lazy"><figcaption>Zona rural · estrada de terra</figcaption></figure>
+        <div class="sv-body">
+          <h3>Do fabricante <em>até a fazenda</em></h3>
+          <p>Máquinas, implementos e insumos levados até onde o asfalto acaba. A gente atende zona rural e combina o acesso antes de sair.</p>
+          <ul class="ticks"><li>Implementos e máquinas agrícolas em carreta prancha</li><li>Entrega em fazenda, com ponto de referência combinado</li><li>Munck para descarregar onde não tem equipamento</li><li>Presença em feiras do setor, como a Agrishow</li></ul>
+          <p class="ideal"><b>Bom para:</b> revendas de máquinas, cooperativas, produtores e fabricantes de implementos.</p>
+          <div class="cta-row"><a href="#cotacao" class="btn btn-primary sv-go" data-tipo="Agro">Cotar transporte agro</a><a class="btn btn-line wa-link" data-msg="Olá! Vim pelo site e quero cotar um transporte agro.">Falar no WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="sv-panel" role="tabpanel" id="sv-ind" aria-labelledby="tab-ind" hidden>
+        <figure class="sv-pic"><img src="img/tanques-inox.webp" alt="Reservatórios de inox na carroceria" loading="lazy"><figcaption>Carga industrial</figcaption></figure>
+        <div class="sv-body">
+          <h3>Para a indústria <em>não parar</em></h3>
+          <p>Matéria-prima, equipamentos e produto acabado, com coleta agendada e acompanhamento até a entrega.</p>
+          <ul class="ticks"><li>Tanques, reservatórios, tubos e estruturas</li><li>Coleta e entrega com horário combinado</li><li>Rastreio pela nota fiscal</li><li>Rotas para todo o Brasil e o Mercosul</li></ul>
+          <p class="ideal"><b>Bom para:</b> indústrias, distribuidoras e construtoras.</p>
+          <div class="cta-row"><a href="#cotacao" class="btn btn-primary sv-go" data-tipo="Industrial">Cotar carga industrial</a><a class="btn btn-line wa-link" data-msg="Olá! Vim pelo site e quero cotar um transporte de carga industrial.">Falar no WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="sv-panel" role="tabpanel" id="sv-indiv" aria-labelledby="tab-indiv" hidden>
+        <figure class="sv-pic"><img src="img/tubos.webp" alt="Tubos de grande diâmetro na carreta" loading="lazy"><figcaption>Peças grandes, levadas inteiras</figcaption></figure>
+        <div class="sv-body">
+          <h3>Grande demais para dividir? <em>A gente leva inteira.</em></h3>
+          <p>Carga indivisível é a que não pode ser desmontada: tanques, tubos de grande diâmetro, estruturas e máquinas. Ela pede planejamento de rota e, às vezes, licença especial.</p>
+          <ul class="ticks"><li>Estudo das medidas e do peso antes da viagem</li><li>Carreta adequada e amarração reforçada</li><li>Munck para içar e posicionar</li><li>Licença especial de trânsito quando a medida exige</li></ul>
+          <p class="ideal"><b>Mande junto:</b> comprimento, largura, altura e peso. Uma foto ajuda muito.</p>
+          <div class="cta-row"><a href="#cotacao" class="btn btn-primary sv-go" data-tipo="Carga indivisível / excesso">Cotar carga indivisível</a><a class="btn btn-line wa-link" data-msg="Olá! Vim pelo site e quero cotar uma carga indivisível. Medidas: ">Falar no WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="sv-panel" role="tabpanel" id="sv-frac" aria-labelledby="tab-frac" hidden>
+        <figure class="sv-pic"><img src="img/estrutura.webp" alt="Caminhão com carga em carreta" loading="lazy"><figcaption>Pague só o espaço que usa</figcaption></figure>
+        <div class="sv-body">
+          <h3>Carga pequena, <em>frete do tamanho dela</em></h3>
+          <p>Quando sua carga não enche um caminhão, ela viaja junto com outras e você paga só pelo espaço que usa.</p>
+          <ul class="ticks"><li>Bom custo para volumes menores</li><li>Coleta no seu endereço</li><li>Rastreio pela nota fiscal</li><li>Zona urbana ou rural</li></ul>
+          <p class="ideal"><b>Bom para:</b> comércio, pequenas indústrias e envios recorrentes.</p>
+          <div class="cta-row"><a href="#cotacao" class="btn btn-primary sv-go" data-tipo="Fracionada">Cotar carga fracionada</a><a class="btn btn-line wa-link" data-msg="Olá! Vim pelo site e quero cotar uma carga fracionada.">Falar no WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="sv-panel" role="tabpanel" id="sv-ded" aria-labelledby="tab-ded" hidden>
+        <figure class="sv-pic"><img src="img/bitrem.webp" alt="Bitrem baú prateado" loading="lazy"><figcaption>Caminhão só pra sua carga</figcaption></figure>
+        <div class="sv-body">
+          <h3>Um caminhão <em>só pra você</em></h3>
+          <p>Carga dedicada (lotação): o veículo sai da sua porta direto para o destino, sem parar para outras entregas.</p>
+          <ul class="ticks"><li>Veículo exclusivo, do tamanho da carga</li><li>Saída direta, sem transbordo</li><li>Baú, carreta aberta ou com munck</li><li>Brasil e Mercosul</li></ul>
+          <p class="ideal"><b>Bom para:</b> cargas urgentes, de alto valor ou que enchem um caminhão.</p>
+          <div class="cta-row"><a href="#cotacao" class="btn btn-primary sv-go" data-tipo="Dedicada (lotação)">Cotar carga dedicada</a><a class="btn btn-line wa-link" data-msg="Olá! Vim pelo site e quero cotar uma carga dedicada.">Falar no WhatsApp</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="route on-dark" id="entrega" aria-labelledby="t-entrega">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker" style="color:#9cc0f5">Como funciona</p><h2 id="t-entrega">Uma entrega <em style="color:#7fb0f7">com a gente</em></h2></div>
+        <p>Toque em cada parada e veja o que acontece com a sua carga, do primeiro contato à entrega.</p>
+      </div>
+      <div class="road" id="road" role="group" aria-label="Etapas da entrega">
+        <span class="fill" id="road-fill"></span>
+        <button class="stop" aria-pressed="true" data-i="0"><span class="dot"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><span><b>Cotação</b><small>pelo WhatsApp</small></span></button>
+        <button class="stop" aria-pressed="false" data-i="1"><span class="dot"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Coleta</b><small>data combinada</small></span></button>
+        <button class="stop" aria-pressed="false" data-i="2"><span class="dot"><svg aria-hidden="true"><use href="#i-box"/></svg></span><span><b>Carregamento</b><small>e amarração</small></span></button>
+        <button class="stop" aria-pressed="false" data-i="3"><span class="dot"><svg aria-hidden="true"><use href="#i-road"/></svg></span><span><b>Na estrada</b><small>rastreio pela NF</small></span></button>
+        <button class="stop" aria-pressed="false" data-i="4"><span class="dot"><svg aria-hidden="true"><use href="#i-check"/></svg></span><span><b>Entrega</b><small>no destino</small></span></button>
+      </div>
+      <div class="stop-card" aria-live="polite">
+        <span class="n" id="sc-n">01</span>
+        <div><h3 id="sc-t"></h3><p id="sc-d"></p><p class="tip" id="sc-tip"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="planejar" aria-labelledby="t-plan">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Planeje seu frete</p><h2 id="t-plan">Monte sua <em>cotação</em></h2></div>
+        <p>Responda 5 perguntas e veja o tipo de veículo que costuma atender e o que ter em mãos. Se estiver certo, manda pra gente com um toque.</p>
+      </div>
+      <div class="plan-grid">
+        <form class="plan-form" id="plan" novalidate>
+          <fieldset><legend><span class="pl-n">1</span>O que vai ser transportado?</legend><div class="pills"><input type="radio" name="pl-tipo" id="pt0" value="Agro" checked><label for="pt0">Agro / máquinas</label><input type="radio" name="pl-tipo" id="pt1" value="Industrial"><label for="pt1">Industrial</label><input type="radio" name="pl-tipo" id="pt2" value="Carga indivisível / excesso"><label for="pt2">Peça grande / indivisível</label><input type="radio" name="pl-tipo" id="pt3" value="Fracionada"><label for="pt3">Poucos volumes</label><input type="radio" name="pl-tipo" id="pt4" value="Dedicada (lotação)"><label for="pt4">Caminhão cheio</label></div></fieldset>
+          <fieldset><legend><span class="pl-n">2</span>Peso aproximado <output id="pl-peso-o">10 t</output></legend>
+            <input type="range" id="pl-peso" min="0" max="13" value="8" aria-describedby="pl-peso-h"><small id="pl-peso-h" class="pl-h">De 500 kg a 57 toneladas</small></fieldset>
+          <fieldset><legend><span class="pl-n">3</span>Para quando?</legend>
+            <div class="seg" role="radiogroup" aria-label="Prazo"><input type="radio" name="pl-prazo" id="pz0" value="urgente"><label for="pz0">Urgente</label><input type="radio" name="pl-prazo" id="pz1" value="esta semana" checked><label for="pz1">Esta semana</label><input type="radio" name="pl-prazo" id="pz2" value="data agendada"><label for="pz2">Agendar</label></div></fieldset>
+          <fieldset><legend><span class="pl-n">4</span>A carga tem…</legend>
+            <label class="tog"><input type="checkbox" id="pl-exc"><span>Medida fora do padrão (larga, alta ou longa)</span></label>
+            <label class="tog"><input type="checkbox" id="pl-munck"><span>Precisa de munck para carregar ou descarregar</span></label>
+          </fieldset>
+          <fieldset style="margin-bottom:0"><legend><span class="pl-n">5</span>Onde é a entrega?</legend>
+            <label class="tog"><input type="checkbox" id="pl-rural"><span>Zona rural / fazenda</span></label>
+            <label class="tog"><input type="checkbox" id="pl-merc"><span>Fora do Brasil (Mercosul)</span></label>
+          </fieldset>
+        </form>
+        <article class="plan-out on-dark" aria-live="polite">
+          <p class="po-k">Veículo que costuma atender</p>
+          <h3 class="po-veh" id="po-veh"></h3>
+          <p class="po-meta" id="po-meta"></p>
+          <div class="po-badges" id="po-badges"></div>
+          <p class="po-t">O que ter em mãos</p>
+          <ul class="po-list" id="po-list"></ul>
+          <div class="po-cta">
+            <a class="btn btn-wa" id="po-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp (31) 98446-7200</a>
+            <a class="btn btn-wa" id="po-wa2" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp (31) 99122-4323</a>
+            <a class="btn btn-line" id="po-form" href="#cotacao">Completar a cotação</a>
+          </div>
+          <p class="po-warn">É uma estimativa para ajudar no pedido. A equipe confirma o veículo, o prazo e o valor na cotação.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="bases" aria-labelledby="t-bases" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Onde estamos</p><h2 id="t-bases">Sede em Minas, <em>apoio no Brasil todo</em></h2></div>
+        <p>A sede fica na região metropolitana de BH. Os pontos de apoio em Curitiba, Salvador e Manaus ajudam as rotas longas, e daqui a carga segue para o Mercosul.</p>
+      </div>
+      <div class="bases">
+        <div class="map" data-reveal>
+          <svg viewBox="0 0 600 460" role="img" aria-label="Mapa esquemático com a sede em Contagem e os pontos de apoio em Manaus, Salvador e Curitiba">
+            <defs><linearGradient id="g-l" x1="0" x2="1"><stop offset="0" stop-color="#1f6bd6"/><stop offset="1" stop-color="#7fb0f7"/></linearGradient>
+            <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="rgba(255,255,255,.08)"/></pattern></defs>
+            <rect width="600" height="460" fill="url(#dots)"/>
+            <path d="M120 70 C210 30 330 40 420 90 C480 120 540 160 540 220 C530 270 480 290 440 320 C400 350 380 400 330 430 C300 445 270 430 260 400 C240 360 210 330 180 300 C130 260 80 220 80 160 C80 120 95 85 120 70Z" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 6"/>
+            <g fill="none" stroke="url(#g-l)" stroke-width="2.5" class="dash">
+              <path d="M380 300 Q300 200 200 110"/><path d="M380 300 Q440 250 470 215"/><path d="M380 300 Q340 340 320 380"/><path d="M320 380 Q270 410 220 435"/>
+            </g>
+            <g><circle cx="380" cy="300" r="10" fill="#1f6bd6" class="pulse"/><circle cx="380" cy="300" r="9" fill="#1f6bd6" stroke="#fff" stroke-width="3"/><text x="398" y="300" class="lbl">Contagem/MG</text><text x="398" y="316" class="sub">Sede</text></g>
+            <g><circle cx="200" cy="110" r="7" fill="#fff"/><text x="214" y="106" class="lbl">Manaus/AM</text><text x="214" y="122" class="sub">Ponto de apoio</text></g>
+            <g><circle cx="470" cy="215" r="7" fill="#fff"/><text x="420" y="196" class="lbl">Salvador/BA</text><text x="420" y="180" class="sub">Ponto de apoio</text></g>
+            <g><circle cx="320" cy="380" r="7" fill="#fff"/><text x="334" y="384" class="lbl">Curitiba/PR</text><text x="334" y="400" class="sub">Ponto de apoio</text></g>
+            <g><circle cx="220" cy="435" r="6" fill="none" stroke="#9cc0f5" stroke-width="2"/><text x="100" y="430" class="lbl">Mercosul</text><text x="100" y="446" class="sub">rotas internacionais</text></g>
+          </svg>
+        </div>
+        <div class="base-list">
+          <div class="base hq" data-reveal><span class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Sede · Contagem/MG</b><span>Rua Tinguassu, 472, Novo Eldorado · CEP 32341-210</span></span></div>
+          <div class="base" data-reveal><span class="ic"><svg aria-hidden="true"><use href="#i-truck"/></svg></span><span><b>Curitiba/PR</b><span>Ponto de apoio para o Sul e o Mercosul</span></span></div>
+          <div class="base" data-reveal><span class="ic"><svg aria-hidden="true"><use href="#i-truck"/></svg></span><span><b>Salvador/BA</b><span>Ponto de apoio para o Nordeste</span></span></div>
+          <div class="base" data-reveal><span class="ic"><svg aria-hidden="true"><use href="#i-truck"/></svg></span><span><b>Manaus/AM</b><span>Ponto de apoio para o Norte</span></span></div>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Tinguassu+472+Novo+Eldorado+Contagem+MG" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Ver a sede no mapa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" aria-label="Nossa missão">
+    <div class="wrap" data-reveal>
+      <p>Preço justo, resposta rápida e transparência do começo ao fim da viagem.</p>
+      <cite>Nossa missão · Grupo Almeida</cite>
+    </div>
+  </section>
+
+  <section id="sobre" aria-labelledby="t-sobre">
+    <div class="wrap about">
+      <div class="about-pics" data-reveal>
+        <img src="img/munck-tubos.webp" alt="Caminhão com munck descarregando tubos" loading="lazy">
+        <img src="img/tanque-2.webp" alt="Caminhão branco com carreta levando um tanque" loading="lazy">
+        <div class="about-badge"><strong>18</strong><span>anos no mercado<br>logístico</span></div>
+      </div>
+      <div class="about-txt" data-reveal>
+        <p class="kicker">Quem somos</p>
+        <h2 id="t-sobre">Logística feita <em>por quem está na estrada</em></h2>
+        <p style="margin-top:1rem">O Grupo Almeida Transportes nasceu para oferecer soluções em transporte rodoviário, armazenagem e distribuição. Ao longo dos anos, investimos em renovação de frota, tecnologia e capacitação das pessoas, com gestão da coleta até a entrega.</p>
+        <p>Somos especialistas em transporte para o agro e a indústria, cargas indivisíveis, fracionadas e dedicadas, sempre com soluções pensadas para cada cliente.</p>
+        <div class="mv">
+          <div><b>Missão</b><p>Uma relação custo-benefício saudável para o cliente, com preço competitivo e retorno ágil, íntegro e transparente.</p></div>
+          <div><b>Valores</b><p>Ética, integridade, responsabilidade social e lealdade.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rastreio" aria-labelledby="t-ras" style="padding-top:0">
+    <div class="wrap">
+      <div class="track" data-reveal>
+        <div><h2 id="t-ras">Rastreie sua carga</h2><p>Só precisa do número da nota fiscal. O resultado abre no nosso sistema de rastreio, em uma nova aba.</p></div>
+        <form id="track-form" method="post" action="https://www.grupoalmeidatransportes.com.br/" target="_blank" novalidate>
+          <label class="sr" for="t-nf">Número da nota fiscal</label>
+          <input name="nf_numero" id="t-nf" inputmode="numeric" placeholder="Nº da nota fiscal" autocomplete="off">
+          <input type="hidden" name="pesquisar_nf" value="1">
+          <button type="submit" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-search"/></svg>Rastrear</button>
+        </form>
+        <p class="err" id="t-err" role="alert" style="grid-column:1/-1;margin:0"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cotacao" aria-labelledby="t-cot" style="padding-top:0">
+    <div class="wrap booking">
+      <div class="booking-side">
+        <p class="kicker">Cotação</p>
+        <h2 id="t-cot">Peça sua <em>cotação</em></h2>
+        <p style="margin-top:1rem">Quanto mais detalhes, mais rápida e certa vem a resposta. O formulário monta a mensagem e abre o WhatsApp: você confere e envia.</p>
+        <ul class="side-list">
+          <li><b>1</b>Preencha origem, destino e a carga</li>
+          <li><b>2</b>Toque em "Enviar cotação" e confira a mensagem</li>
+          <li><b>3</b>A equipe responde com veículo, prazo e valor</li>
+        </ul>
+      </div>
+      <form class="form-card" id="cot" novalidate>
+        <div class="row">
+          <label>Seu nome *<input id="c-nome" autocomplete="name"></label>
+          <label>Empresa <small>(opcional)</small><input id="c-emp" autocomplete="organization"></label>
+        </div>
+        <div class="row">
+          <label>Origem (cidade/UF) *<input id="c-de"></label>
+          <label>Destino (cidade/UF) *<input id="c-para"></label>
+        </div>
+        <div class="row">
+          <label>Tipo de carga *<select id="c-tipo"><option value="">Escolha</option><option>Agro</option><option>Industrial</option><option>Carga indivisível / excesso</option><option>Fracionada</option><option>Dedicada (lotação)</option><option>Não sei ainda</option></select></label>
+          <label>O que é a carga?<input id="c-oque" placeholder="Ex.: 2 tanques de 10 mil litros"></label>
+        </div>
+        <div class="row">
+          <label>Peso aproximado<input id="c-peso" placeholder="Ex.: 8 toneladas"></label>
+          <label>Medidas (C × L × A)<input id="c-med" placeholder="Ex.: 6 × 2,5 × 2,8 m"></label>
+        </div>
+        <div class="row">
+          <label>Data da coleta<input type="date" id="c-data"></label>
+          <label>Valor da nota fiscal <small>(opcional)</small><input id="c-valor" inputmode="decimal" placeholder="R$"></label>
+        </div>
+        <label class="tog"><input type="checkbox" id="c-rural"><span>Entrega ou coleta em zona rural</span></label>
+        <label class="tog"><input type="checkbox" id="c-munck"><span>Precisa de munck</span></label>
+        <label>Observação<textarea id="c-obs" rows="3" placeholder="Horário de recebimento, acesso, contato no local…"></textarea></label>
+        <fieldset class="dest"><legend>Enviar para o WhatsApp</legend><div class="seg seg2"><input type="radio" name="cd" id="cd1" value="1" checked><label for="cd1">(31) 98446-7200</label><input type="radio" name="cd" id="cd2" value="2"><label for="cd2">(31) 99122-4323</label></div></fieldset>
+        <p class="err" id="c-err" role="alert"></p>
+        <button type="submit" class="btn btn-wa" style="width:100%"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar cotação pelo WhatsApp</button>
+        <p class="lgpd">Este site não guarda o que você digita. Os dados só servem para montar a mensagem e vão para a empresa quando você enviar pelo seu WhatsApp.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="duvidas" aria-labelledby="t-duv" style="padding-top:0">
+    <div class="wrap">
+      <div class="head" style="grid-template-columns:1fr;text-align:center;justify-items:center">
+        <div><p class="kicker">Dúvidas</p><h2 id="t-duv">Perguntas <em>frequentes</em></h2></div>
+      </div>
+      <div class="faq">
+        <details><summary>Vocês atendem zona rural?</summary><p>Sim. Atendemos zona urbana e rural. Na cotação, conte como é o acesso (estrada de terra, ponto de referência, portão) para a gente mandar o veículo certo.</p></details>
+        <details><summary>Fazem transporte para fora do Brasil?</summary><p>Sim, atendemos o Brasil e os países do Mercosul. Informe a cidade de destino na cotação e a equipe passa as condições da rota.</p></details>
+        <details><summary>Qual a diferença entre carga fracionada e dedicada?</summary><p>Na fracionada, sua carga divide o caminhão com outras e você paga pelo espaço que usa. Na dedicada, o caminhão é só seu e vai direto ao destino.</p></details>
+        <details><summary>O que é carga indivisível?</summary><p>É a carga que não pode ser desmontada para o transporte, como tanques, tubos de grande diâmetro, estruturas e máquinas. Quando passa das medidas comuns, pode precisar de licença especial, e a gente orienta na cotação.</p></details>
+        <details><summary>Como rastreio minha carga?</summary><p>Use o campo <a href="#rastreio" style="color:var(--azul-deep);font-weight:700">Rastreie sua carga</a> com o número da nota fiscal. Se não encontrar, chame a gente no WhatsApp.</p></details>
+        <details><summary>Quanto custa o frete e qual o prazo?</summary><p>Depende da rota, do peso, das medidas e do tipo de veículo. Envie a cotação e a equipe responde com valor e prazo.</p></details>
+        <details><summary>Vocês têm munck?</summary><p>Temos operações com caminhão munck para carregar e descarregar no local. Marque essa opção na cotação para a equipe confirmar a disponibilidade.</p></details>
+      </div>
+      <div class="portals">
+        <a class="portal" href="https://grupoalmeidatransportes.com.br/Pages/LoginUser.php" target="_blank" rel="noopener"><b>Solicitação de coleta</b><span>Para clientes cadastrados pedirem coleta.</span><i>Entrar →</i></a>
+        <a class="portal" href="https://grupoalmeidatransportes.com.br/vendor/Contato.php" target="_blank" rel="noopener"><b>Trabalhe conosco</b><span>Motoristas e equipe: envie seus dados.</span><i>Enviar currículo →</i></a>
+        <a class="portal" href="https://grupoalmeidatransportes.com.br/Pages/admin.php" target="_blank" rel="noopener"><b>Área restrita</b><span>Acesso da equipe Grupo Almeida.</span><i>Entrar →</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact on-dark" id="contato" aria-labelledby="t-cont">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="kicker" style="color:#9cc0f5">Contato</p>
+        <h2 id="t-cont">Sua próxima carga <em style="color:#7fb0f7">começa aqui</em></h2>
+        <p>Fale com a equipe pelo WhatsApp, por telefone ou e-mail. Atendemos todo o Brasil e o Mercosul.</p>
+        <div class="cta-row"><a class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site do Grupo Almeida e quero uma cotação." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a><a href="#cotacao" class="btn btn-line">Cotação completa</a></div>
+      </div>
+      <div class="c-list">
+        <a class="c-item wa-link" data-msg="Olá! Vim pelo site do Grupo Almeida." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span><small>WhatsApp</small>(31) 98446-7200</span></a>
+        <a class="c-item wa-link" data-num="2" data-msg="Olá! Vim pelo site do Grupo Almeida e quero uma cotação."><svg aria-hidden="true"><use href="#i-wa"/></svg><span><small>WhatsApp · Cotações</small>(31) 99122-4323</span></a>
+        <a class="c-item" href="mailto:administrativo@grupoalmeidatransportes.com.br"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>E-mail</small>administrativo@grupoalmeidatransportes.com.br</span></a>
+        <a class="c-item" href="https://www.instagram.com/grupoalmeida.transpotes/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span><small>Instagram</small>@grupoalmeida.transpotes</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div><img src="img/logo-branco.png" alt="Grupo Almeida, operador logístico e transportes" width="150" height="85" loading="lazy"><p>Transporte rodoviário de cargas para o agro e a indústria, no Brasil e no Mercosul.</p></div>
+      <div><h3>Navegue</h3><ul><li><a href="#servicos">Serviços</a></li><li><a href="#frota">Frota</a></li><li><a href="#planejar">Monte sua cotação</a></li><li><a href="#rastreio">Rastreio de carga</a></li><li><a href="#sobre">Quem somos</a></li></ul></div>
+      <div><h3>Sede</h3><p>Rua Tinguassu, 472, Novo Eldorado<br>Contagem/MG · CEP 32341-210</p><p style="margin-top:.6rem">WhatsApp: <a class="wa-link" data-msg="Olá! Vim pelo site do Grupo Almeida.">(31) 98446-7200</a><br>WhatsApp: <a class="wa-link" data-num="2" data-msg="Olá! Vim pelo site do Grupo Almeida.">(31) 99122-4323</a></p></div>
+    </div>
+    <div class="f-legal">
+      <p><b>Privacidade:</b> este site não usa cookies nem rastreadores e não guarda dados. Os formulários só montam a mensagem que você envia pelo seu WhatsApp. O número da nota fiscal vai direto para o sistema de rastreio da empresa. Para pedir a exclusão de dados enviados, escreva para administrativo@grupoalmeidatransportes.com.br.</p>
+      <p style="margin-top:.6rem">© <span id="ano">2026</span> Grupo Almeida Transportes. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float wa-link" data-msg="Olá! Vim pelo site do Grupo Almeida e quero uma cotação." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+<div class="mbar" id="mbar">
+  <a class="btn btn-wa wa-link" data-msg="Olá! Vim pelo site do Grupo Almeida e quero uma cotação." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="btn btn-primary" href="#rastreio"><svg aria-hidden="true"><use href="#i-search"/></svg>Rastrear</a>
+</div>
+
+<script>
+/* ===== Ajuste aqui ===== */
+const WA = '5531984467200';            // WhatsApp 1: (31) 98446-7200 (botão do site atual)
+const WA2 = '5531991224323';           // WhatsApp 2: (31) 99122-4323 (bio do Instagram, cotações)
+/* ======================= */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const wa = (msg, n) => `https://wa.me/${n == 2 ? WA2 : WA}?text=${encodeURIComponent(msg)}`;
+$$('.wa-link').forEach(a => { a.href = wa(a.dataset.msg || 'Olá! Vim pelo site do Grupo Almeida.', a.dataset.num); a.target = '_blank'; a.rel = 'noopener'; });
+$('#ano').textContent = new Date().getFullYear();
+
+/* cabeçalho e menu */
+const hdr = $('header'), mbar = $('#mbar');
+const onScroll = () => { hdr.classList.toggle('scrolled', scrollY > 30); mbar.classList.toggle('show', scrollY > innerHeight * .7); };
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+const burger = $('.burger'), menu = $('#menu');
+const setMenu = open => { menu.classList.toggle('open', open); burger.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu'); document.body.style.overflow = open ? 'hidden' : ''; };
+burger.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); } });
+
+/* abas acessíveis (topo e serviços) */
+function tabs(list){
+  const btns = [...list.querySelectorAll('[role=tab]')];
+  const pick = (b, focus) => { btns.forEach(x => { const on = x === b; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); if (focus) b.focus(); };
+  btns.forEach((b, i) => {
+    b.addEventListener('click', () => pick(b));
+    b.addEventListener('keydown', e => { const d = {ArrowRight:1, ArrowLeft:-1}[e.key]; if (d) { e.preventDefault(); pick(btns[(i + d + btns.length) % btns.length], true); } });
+  });
+  return pick;
+}
+const pickQuick = tabs($('.q-tabs'));
+tabs($('.tabs'));
+
+/* cotação rápida */
+$('#q-go').addEventListener('click', e => {
+  const de = $('#q-de').value.trim(), para = $('#q-para').value.trim(), tipo = $('#q-tipo').value;
+  if (!de || !para) { e.preventDefault(); $('#q-err').textContent = 'Preencha a origem e o destino.'; (de ? $('#q-para') : $('#q-de')).focus(); return; }
+  $('#q-err').textContent = '';
+  e.currentTarget.href = wa(`Olá! Vim pelo site e quero uma cotação de frete.\nOrigem: ${de}\nDestino: ${para}${tipo ? `\nTipo de carga: ${tipo}` : ''}`, $('[name=qd]:checked').value);
+});
+$('.q-more').addEventListener('click', () => {
+  if ($('#q-de').value) $('#c-de').value = $('#q-de').value;
+  if ($('#q-para').value) $('#c-para').value = $('#q-para').value;
+  if ($('#q-tipo').value) $('#c-tipo').value = $('#q-tipo').value;
+});
+
+/* rastreio: só envia com número */
+[['#qp-ras', '#r-nf', '#r-err'], ['#track-form', '#t-nf', '#t-err']].forEach(([f, i, er]) => {
+  $(f).addEventListener('submit', e => {
+    const v = $(i).value.replace(/\D/g, '');
+    if (!v) { e.preventDefault(); $(er).textContent = 'Digite o número da nota fiscal (só números).'; $(i).focus(); return; }
+    $(i).value = v; $(er).textContent = '';
+  });
+});
+
+/* galeria ampliada */
+const lb = $('#lb');
+$$('.shot').forEach(s => {
+  const open = () => { const img = s.querySelector('img'); $('#lb-img').src = img.src; $('#lb-img').alt = img.alt; $('#lb-t').textContent = s.dataset.title; $('#lb-d').textContent = s.dataset.desc; $('#lb-wa').href = wa(s.dataset.msg); lb.showModal(); };
+  s.addEventListener('click', open);
+  s.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+});
+$('#lb-x').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+/* serviço → marca o tipo na cotação */
+$$('.sv-go').forEach(b => b.addEventListener('click', () => { $('#c-tipo').value = b.dataset.tipo; }));
+
+/* linha do tempo da entrega */
+const STOPS = [
+  ['Cotação', 'Você conta o que é a carga, de onde sai e para onde vai. A equipe responde pelo WhatsApp com o veículo indicado, o prazo e o valor.', 'Dica: peso, medidas e uma foto da carga deixam a cotação mais rápida.'],
+  ['Coleta', 'Com a cotação aprovada, a coleta é agendada no seu endereço, na cidade ou na fazenda.', 'Dica: avise o horário de funcionamento e quem vai receber o motorista.'],
+  ['Carregamento', 'A carga é posicionada e amarrada para viajar firme. Para peças grandes, o munck carrega no local.', 'Dica: deixe a nota fiscal pronta antes do caminhão chegar.'],
+  ['Na estrada', 'A carga segue a rota combinada, com apoio das bases em Curitiba, Salvador e Manaus nas viagens longas.', 'Acompanhe pelo rastreio com o número da nota fiscal.'],
+  ['Entrega', 'A carga chega ao destino e é descarregada como combinado na cotação.', 'Dica: confira a carga na hora e avise a gente se algo estiver diferente.']
+];
+const stops = $$('.stop'), fill = $('#road-fill');
+const setStop = i => {
+  stops.forEach((s, k) => s.setAttribute('aria-pressed', k === i));
+  const [t, d, tip] = STOPS[i];
+  $('#sc-n').textContent = String(i + 1).padStart(2, '0'); $('#sc-t').textContent = t; $('#sc-d').textContent = d; $('#sc-tip').textContent = tip;
+  fill.style.width = (i / (STOPS.length - 1) * 92) + '%';
+};
+stops.forEach((s, i) => s.addEventListener('click', () => setStop(i)));
+setStop(0);
+
+/* monte sua cotação */
+const PESOS = [0.5, 1, 1.5, 3, 5, 6, 8, 10, 14, 20, 27, 33, 45, 57];
+const fmtPeso = t => t < 1 ? `${t * 1000} kg` : `${String(t).replace('.', ',')} t`;
+function veiculo(t, exc, munck){
+  if (exc) return ['Carreta prancha ou extensiva', 'Para peças fora da medida comum. Pode precisar de licença especial de trânsito.'];
+  if (munck && t <= 14) return ['Caminhão com munck', 'Carrega e descarrega sozinho, sem empilhadeira no local.'];
+  if (t <= 1.5) return ['VUC ou 3/4', 'Veículo leve, bom para cidade e volumes menores.'];
+  if (t <= 6) return ['Caminhão toco', 'Médio porte, entra em lugares mais apertados.'];
+  if (t <= 14) return ['Caminhão truck', 'Bom equilíbrio entre capacidade e acesso.'];
+  if (t <= 33) return ['Carreta', 'Para cargas pesadas e viagens longas.'];
+  return ['Bitrem ou rodotrem', 'Conjunto de maior capacidade para grandes volumes.'];
+}
+const plan = $('#plan');
+function renderPlan(){
+  const tipo = plan.querySelector('[name=pl-tipo]:checked').value;
+  const t = PESOS[+$('#pl-peso').value];
+  const prazo = plan.querySelector('[name=pl-prazo]:checked').value;
+  const exc = $('#pl-exc').checked || tipo === 'Carga indivisível / excesso', munck = $('#pl-munck').checked, rural = $('#pl-rural').checked, merc = $('#pl-merc').checked;
+  $('#pl-peso-o').textContent = fmtPeso(t);
+  const [v, vd] = veiculo(t, exc, munck);
+  $('#po-veh').textContent = v;
+  $('#po-meta').textContent = `${vd} ${tipo === 'Fracionada' && t <= 6 && !exc ? 'Como são poucos volumes, a carga fracionada pode sair mais em conta.' : ''}`.trim();
+  const badges = [tipo, fmtPeso(t), prazo, rural && 'zona rural', munck && 'munck', exc && 'medida especial', merc && 'Mercosul'].filter(Boolean);
+  $('#po-badges').innerHTML = badges.map(b => `<span>${b}</span>`).join('');
+  const list = ['Nota fiscal (ou o valor da carga)', 'Endereço completo de coleta e de entrega', 'Peso e quantidade de volumes', 'Nome e telefone de quem recebe'];
+  if (exc) list.push('Medidas exatas (C × L × A) e uma foto da peça');
+  if (munck) list.push('Espaço firme e plano para o munck trabalhar');
+  if (rural) list.push('Ponto de referência ou localização e como está a estrada');
+  if (merc) list.push('Dados do destinatário no exterior e documentos de exportação');
+  if (prazo === 'urgente') list.push('Horário limite para coleta e entrega');
+  $('#po-list').innerHTML = list.map(x => `<li>${x}</li>`).join('');
+  const msg = `Olá! Montei minha cotação no site:\nCarga: ${tipo}\nPeso aprox.: ${fmtPeso(t)}\nPrazo: ${prazo}` +
+    (exc ? '\nMedida fora do padrão: sim' : '') + (munck ? '\nPrecisa de munck: sim' : '') + (rural ? '\nZona rural: sim' : '') + (merc ? '\nDestino no Mercosul: sim' : '') +
+    `\nVeículo sugerido no site: ${v}\nOrigem: \nDestino: `;
+  $('#po-wa').href = wa(msg, 1); $('#po-wa2').href = wa(msg, 2);
+  $('#po-form').dataset.tipo = tipo; $('#po-form').dataset.peso = fmtPeso(t); $('#po-form').dataset.rural = rural; $('#po-form').dataset.munck = munck;
+}
+plan.addEventListener('input', renderPlan); plan.addEventListener('change', renderPlan); renderPlan();
+$('#po-form').addEventListener('click', e => { const d = e.currentTarget.dataset; $('#c-tipo').value = d.tipo; $('#c-peso').value = d.peso; $('#c-rural').checked = d.rural === 'true'; $('#c-munck').checked = d.munck === 'true'; });
+
+/* cotação completa */
+const hoje = new Date(); hoje.setMinutes(hoje.getMinutes() - hoje.getTimezoneOffset());
+$('#c-data').min = hoje.toISOString().slice(0, 10);
+$('#cot').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => $(id).value.trim();
+  const req = [['#c-nome', 'seu nome'], ['#c-de', 'a origem'], ['#c-para', 'o destino'], ['#c-tipo', 'o tipo de carga']];
+  const falta = req.find(([id]) => !v(id));
+  if (falta) { $('#c-err').textContent = `Preencha ${falta[1]}.`; $(falta[0]).focus(); return; }
+  if (v('#c-data') && v('#c-data') < $('#c-data').min) { $('#c-err').textContent = 'A data da coleta já passou.'; $('#c-data').focus(); return; }
+  $('#c-err').textContent = '';
+  const data = v('#c-data') ? v('#c-data').split('-').reverse().join('/') : '';
+  const linhas = [
+    'Olá! Quero uma cotação de frete (pelo site).',
+    `Nome: ${v('#c-nome')}`, v('#c-emp') && `Empresa: ${v('#c-emp')}`,
+    `Origem: ${v('#c-de')}`, `Destino: ${v('#c-para')}`, `Tipo de carga: ${v('#c-tipo')}`,
+    v('#c-oque') && `Carga: ${v('#c-oque')}`, v('#c-peso') && `Peso: ${v('#c-peso')}`, v('#c-med') && `Medidas: ${v('#c-med')}`,
+    data && `Coleta: ${data}`, v('#c-valor') && `Valor da NF: ${v('#c-valor')}`,
+    $('#c-rural').checked && 'Zona rural: sim', $('#c-munck').checked && 'Precisa de munck: sim',
+    v('#c-obs') && `Obs.: ${v('#c-obs')}`
+  ].filter(Boolean);
+  window.open(wa(linhas.join('\n'), $('[name=cd]:checked').value), '_blank', 'noopener');
+});
+
+/* aparecer ao rolar */
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.12});
+$$('[data-reveal]').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
