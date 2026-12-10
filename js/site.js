@@ -9,7 +9,7 @@ const B = '';
 const TXT = {en: {
   waMsg: 'Hello! I found you on the Grupo Almeida website.',
   pause: 'Pause video', play: 'Play video', pauseL: 'Pause background video', playL: 'Play background video',
-  menuOpen: 'Open menu', menuClose: 'Close menu',
+  menuOpen: 'Open menu', menuClose: 'Close menu', railPause: 'Pause photos', railPlay: 'Play photos',
   nfErr: 'Enter the invoice number.', of: 'of', bigger: 'view larger',
   tags: {agro:'Agribusiness', ind:'Industry', indiv:'Oversized', munck:'Crane & container'},
   fotos: [
@@ -48,7 +48,7 @@ const TXT = {en: {
 }, pt: {
   waMsg: 'Olá! Vim pelo site do Grupo Almeida.',
   pause: 'Pausar vídeo', play: 'Ver vídeo', pauseL: 'Pausar o vídeo de fundo', playL: 'Tocar o vídeo de fundo',
-  menuOpen: 'Abrir menu', menuClose: 'Fechar menu',
+  menuOpen: 'Abrir menu', menuClose: 'Fechar menu', railPause: 'Pausar as fotos', railPlay: 'Girar as fotos',
   nfErr: 'Digite o número da nota fiscal.', of: 'de', bigger: 'ver maior',
   tags: {agro:'Agro', ind:'Indústria', indiv:'Indivisível', munck:'Munck e contêiner'},
   fotos: [
@@ -159,6 +159,43 @@ const railStep = () => Math.min(rail.clientWidth * .8, 760);
 $('#rail-prev').addEventListener('click', () => rail.scrollBy({left: -railStep(), behavior: reduce ? 'auto' : 'smooth'}));
 $('#rail-next').addEventListener('click', () => rail.scrollBy({left: railStep(), behavior: reduce ? 'auto' : 'smooth'}));
 
+/* galeria girando sozinha: para com o mouse em cima, com foco, com toque, com a foto aberta,
+   fora da tela e com "reduzir movimento"; o botão do meio pausa de vez */
+const rp = $('#rail-play');
+let railOn = !reduce, railHold = false, railSeen = false, railIdle = 0;
+const setRailPlay = () => { rp.querySelector('use').setAttribute('href', railOn ? '#i-pause' : '#i-play'); rp.setAttribute('aria-label', railOn ? T.railPause : T.railPlay); rp.setAttribute('aria-pressed', !railOn); };
+setRailPlay();
+rp.addEventListener('click', () => { railOn = !railOn; setRailPlay(); });
+const railSec = $('#frota');
+railSec.addEventListener('mouseenter', () => railHold = true);
+railSec.addEventListener('mouseleave', () => railHold = false);
+railSec.addEventListener('focusin', () => railHold = true);
+railSec.addEventListener('focusout', () => railHold = false);
+rail.addEventListener('pointerdown', () => railIdle = Date.now() + 8000);
+/* arrastar com o mouse (no celular o dedo já desliza) */
+let drag = null, dragged = false;
+rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button !== 0) return; drag = {x: e.clientX, left: rail.scrollLeft}; dragged = false; });
+addEventListener('pointermove', e => {
+  if (!drag) return;
+  const dx = e.clientX - drag.x;
+  if (!dragged && Math.abs(dx) > 6) { dragged = true; rail.classList.add('dragging'); }
+  if (dragged) { rail.scrollLeft = drag.left - dx; railIdle = Date.now() + 8000; }
+});
+addEventListener('pointerup', () => { if (!drag) return; drag = null; rail.classList.remove('dragging'); });
+rail.addEventListener('click', e => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
+rail.addEventListener('dragstart', e => e.preventDefault());
+rail.addEventListener('touchstart', () => railIdle = Date.now() + 8000, {passive:true});
+rail.addEventListener('keydown', e => { const d = {ArrowRight:1, ArrowLeft:-1}[e.key]; if (d) { e.preventDefault(); rail.scrollBy({left: d * railStep(), behavior: reduce ? 'auto' : 'smooth'}); railIdle = Date.now() + 8000; } });
+rail.addEventListener('wheel', () => railIdle = Date.now() + 8000, {passive:true});
+new IntersectionObserver(es => railSeen = es[0].isIntersecting, {threshold:.3}).observe(rail);
+setInterval(() => {
+  if (!railOn || railHold || !railSeen || lb.open || document.hidden || Date.now() < railIdle) return;
+  const card = rail.querySelector('.shot:not([hidden])'); if (!card) return;
+  const step = card.offsetWidth + 16;
+  if (rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 8) rail.scrollTo({left: 0, behavior: 'smooth'});
+  else rail.scrollBy({left: step, behavior: 'smooth'});
+}, 3200);
+
 /* mapa de rotas */
 const P = ([lon, lat]) => [((lon + 75) * 11 + 12).toFixed(1), ((6 - lat) * 11 + 12).toFixed(1)];
 const BR = [[-73.9,-7.3],[-72.9,-9.4],[-70.5,-11],[-68.7,-11.1],[-65.4,-9.8],[-64.4,-12.4],[-61,-13.5],[-60.2,-15.1],[-58.3,-16.3],[-58.2,-19.8],[-57.8,-22.1],[-55.7,-22.6],[-54.6,-25.6],[-53.7,-26.3],[-55.8,-28.2],[-57.6,-30.2],[-56,-31],[-53.4,-33.7],[-52.1,-32.1],[-50.7,-30.4],[-48.6,-28.5],[-48.5,-26],[-47.9,-25],[-46.3,-24],[-44.7,-23.3],[-42,-22.9],[-41,-22],[-40.3,-20.3],[-39.7,-19],[-39,-17.5],[-39,-14.5],[-38.5,-13],[-37,-11],[-35.2,-9],[-34.8,-7.2],[-35.2,-5.5],[-37.2,-4.8],[-38.5,-3.7],[-41,-2.9],[-44.3,-2.5],[-48.5,-1],[-50,0],[-51.2,4.4],[-52.5,2.3],[-54.5,2.3],[-56.5,1.9],[-58.5,1.3],[-59.8,2.4],[-60,5.2],[-61.3,4.5],[-62.8,3.6],[-64.1,3.9],[-64.8,2],[-66.9,1.2],[-67.8,2],[-69.5,1.1],[-69.4,-1.1],[-69.9,-4.3],[-72.9,-5.1]];
@@ -247,7 +284,7 @@ function setLang(l, push = true){
   document.documentElement.lang = en ? 'en' : 'pt-BR';
   langBtn.lang = en ? 'pt-BR' : 'en';
   T = TXT[en ? 'en' : 'pt'];
-  bindWa(); renderRail(); mkRotas(); renderRotas(); pickRota(rotaAtual, false); setStop(stopAtual); setVal(valAtual); setVid(!vid.paused);
+  bindWa(); renderRail(); mkRotas(); renderRotas(); pickRota(rotaAtual, false); setStop(stopAtual); setVal(valAtual); setVid(!vid.paused); setRailPlay();
   $('#ano').textContent = new Date().getFullYear();
   burger.setAttribute('aria-label', menu.classList.contains('open') ? T.menuClose : T.menuOpen);
   $('#t-err').textContent = '';

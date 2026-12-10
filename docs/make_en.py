@@ -64,6 +64,7 @@ PAIRS = [
  ('Carga de verdade, <em>na estrada todo dia</em>', 'Real cargo, <em>on the road every day</em>'),
  ('aria-label="Fotos anteriores"', 'aria-label="Previous photos"'),
  ('aria-label="Próximas fotos"', 'aria-label="Next photos"'),
+ ('aria-label="Pausar as fotos"', 'aria-label="Pause photos"'),
  ('aria-label="Filtrar fotos"', 'aria-label="Filter photos"'),
  ('data-f="">Todas</button>', 'data-f="">All</button>'),
  ('data-f="agro">Agro</button>', 'data-f="agro">Agribusiness</button>'),
